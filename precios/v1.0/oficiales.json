@@ -1,5 +1,5 @@
 {
-  "version": "v20261121-152118-precios",
+  "version": "v20261231-162250",
   "fuente": "Aportes de proveedores y datos de mercado",
   "precios": [],
   "ciudades": [
@@ -9405,6 +9405,42 @@
           "nota": "Alta 2026-10-22 · aporte de usuario (Índice ArqOn) — aplicada a las 9 ciudades (ajustar por ciudad con aportes)",
           "idCanonico": "alquiler_de_puntal_metalico_dia",
           "categoria": "Herramientas"
+        },
+        {
+          "nombre": "Fibra plástica de polipropileno",
+          "codigo": "",
+          "tipoInsumo": "MATERIAL",
+          "precio": 45.0,
+          "unidad": "Kg",
+          "nota": "Índice ArqOn: 1 aporte de usuario (precio de referencia)",
+          "idCanonico": "fibra_plastica_de_polipropileno_kg"
+        },
+        {
+          "nombre": "Soga de polipropileno trenzada",
+          "codigo": "",
+          "tipoInsumo": "MATERIAL",
+          "precio": 4.0,
+          "unidad": "m",
+          "nota": "Índice ArqOn: 1 aporte de usuario (precio de referencia)",
+          "idCanonico": "soga_de_polipropileno_trenzada_m"
+        },
+        {
+          "nombre": "Agua",
+          "codigo": "",
+          "tipoInsumo": "MATERIAL",
+          "precio": 0.5,
+          "unidad": "L",
+          "nota": "Índice ArqOn: 1 aporte de usuario (precio de referencia)",
+          "idCanonico": "agua_l"
+        },
+        {
+          "nombre": "Cemento ip-40",
+          "codigo": "",
+          "tipoInsumo": "MATERIAL",
+          "precio": 1.12,
+          "unidad": "Kg",
+          "nota": "Índice ArqOn: 1 aporte de usuario (precio de referencia)",
+          "idCanonico": "cemento_ip_40_kg"
         }
       ],
       "nombreCorto": "Cochabamba",
@@ -28219,6 +28255,825 @@
           "nota": "Alta 2026-10-22 · aporte de usuario (Índice ArqOn) — aplicada a las 9 ciudades (ajustar por ciudad con aportes)",
           "idCanonico": "alquiler_de_puntal_metalico_dia",
           "categoria": "Herramientas"
+        },
+        {
+          "nombre": "Ladrillo Cerámico 6H BIG 33",
+          "codigo": "",
+          "tipoInsumo": "MATERIAL",
+          "precio": 2.1,
+          "unidad": "Pza",
+          "nota": "Índice ArqOn: 1 aporte de usuario (precio de referencia)",
+          "idCanonico": "ladrillo_ceramico_6h_big_33_pza"
+        },
+        {
+          "nombre": "Baranda Metálica",
+          "codigo": "",
+          "tipoInsumo": "MATERIAL",
+          "precio": 5500.0,
+          "unidad": "Glb",
+          "nota": "Índice ArqOn: 1 aporte de usuario (precio de referencia)",
+          "idCanonico": "baranda_metalica_glb"
+        },
+        {
+          "nombre": "Escalera Metálica Caracol",
+          "codigo": "",
+          "tipoInsumo": "MATERIAL",
+          "precio": 4500.0,
+          "unidad": "Glb",
+          "nota": "Índice ArqOn: 1 aporte de usuario (precio de referencia)",
+          "idCanonico": "escalera_metalica_caracol_glb"
+        },
+        {
+          "nombre": "Puertas y ventanas aluminio vidrio templado Obra vendida",
+          "codigo": "",
+          "tipoInsumo": "MATERIAL",
+          "precio": 25500.0,
+          "unidad": "Glb",
+          "nota": "Índice ArqOn: 1 aporte de usuario (precio de referencia)",
+          "idCanonico": "puertas_y_ventanas_aluminio_vidrio_templado_obra_vendida_glb"
+        },
+        {
+          "nombre": "Canaleta Pluvial Metalica #36",
+          "codigo": "",
+          "tipoInsumo": "MATERIAL",
+          "precio": 110.0,
+          "unidad": "ml",
+          "nota": "Índice ArqOn: 1 aporte de usuario (precio de referencia)",
+          "idCanonico": "canaleta_pluvial_metalica_36_ml"
+        },
+        {
+          "nombre": "Calamina #40 y correas tinglado",
+          "codigo": "",
+          "tipoInsumo": "MATERIAL",
+          "precio": 50.0,
+          "unidad": "m2",
+          "nota": "Índice ArqOn: 1 aporte de usuario (precio de referencia)",
+          "idCanonico": "calamina_40_y_correas_tinglado_m2"
+        },
+        {
+          "nombre": "Masa Corrida Brillo",
+          "codigo": "",
+          "tipoInsumo": "MATERIAL",
+          "precio": 12.5,
+          "unidad": "Kg",
+          "nota": "Índice ArqOn: 1 aporte de usuario (precio de referencia)",
+          "idCanonico": "masa_corrida_brillo_kg"
+        },
+        {
+          "nombre": "Masa Acrilica Brillo",
+          "codigo": "",
+          "tipoInsumo": "MATERIAL",
+          "precio": 17.5,
+          "unidad": "Kg",
+          "nota": "Índice ArqOn: 1 aporte de usuario (precio de referencia)",
+          "idCanonico": "masa_acrilica_brillo_kg"
+        },
+        {
+          "nombre": "Andamio Multidireccional Doble Altura + Ventosas + Grúa Pluma Chica",
+          "codigo": "",
+          "tipoInsumo": "HERRAMIENTA",
+          "precio": 75.0,
+          "unidad": "Glb",
+          "nota": "Índice ArqOn: 1 aporte de usuario (precio de referencia)",
+          "idCanonico": "andamio_multidireccional_doble_altura_ventosas_grua_pluma_chica_glb"
+        },
+        {
+          "nombre": "Crucetas 2mm bolsa x 100u",
+          "codigo": "",
+          "tipoInsumo": "MATERIAL",
+          "precio": 15.0,
+          "unidad": "Bolsa",
+          "nota": "Índice ArqOn: 1 aporte de usuario (precio de referencia)",
+          "idCanonico": "crucetas_2mm_bolsa_x_100u_bolsa"
+        },
+        {
+          "nombre": "Tablero Melamina RH Gris Arcilla 18mm (plancha 2,40x1,20)",
+          "codigo": "",
+          "tipoInsumo": "MATERIAL",
+          "precio": 195.0,
+          "unidad": "m2",
+          "nota": "Índice ArqOn: 1 aporte de usuario (precio de referencia)",
+          "idCanonico": "tablero_melamina_rh_gris_arcilla_18mm_plancha_2_40x1_20_m2"
+        },
+        {
+          "nombre": "Ceramica Gladymar Teefe Gris Mate (0.60 x 0.60)",
+          "codigo": "",
+          "tipoInsumo": "MATERIAL",
+          "precio": 54.05,
+          "unidad": "m2",
+          "nota": "Índice ArqOn: 1 aporte de usuario (precio de referencia)",
+          "idCanonico": "ceramica_gladymar_teefe_gris_mate_0_60_x_0_60_m2"
+        },
+        {
+          "nombre": "Tubo Colgador Oval + Soportes",
+          "codigo": "",
+          "tipoInsumo": "MATERIAL",
+          "precio": 20.0,
+          "unidad": "ml",
+          "nota": "Índice ArqOn: 1 aporte de usuario (precio de referencia)",
+          "idCanonico": "tubo_colgador_oval_soportes_ml"
+        },
+        {
+          "nombre": "Riel Doble Aluminio Superior + Inferior Gris Arcilla 3m",
+          "codigo": "",
+          "tipoInsumo": "MATERIAL",
+          "precio": 70.0,
+          "unidad": "ml",
+          "nota": "Índice ArqOn: 1 aporte de usuario (precio de referencia)",
+          "idCanonico": "riel_doble_aluminio_superior_inferior_gris_arcilla_3m_ml"
+        },
+        {
+          "nombre": "Kit 4 carros + 2 Frenos Suaves para Puerta Corrediza (80kg)",
+          "codigo": "",
+          "tipoInsumo": "MATERIAL",
+          "precio": 90.0,
+          "unidad": "Juego",
+          "nota": "Índice ArqOn: 1 aporte de usuario (precio de referencia)",
+          "idCanonico": "kit_4_carros_2_frenos_suaves_para_puerta_corrediza_80kg_juego"
+        },
+        {
+          "nombre": "Tirador Embutido Largo 400mm Gris Arcilla",
+          "codigo": "",
+          "tipoInsumo": "MATERIAL",
+          "precio": 35.0,
+          "unidad": "Pza",
+          "nota": "Índice ArqOn: 1 aporte de usuario (precio de referencia)",
+          "idCanonico": "tirador_embutido_largo_400mm_gris_arcilla_pza"
+        },
+        {
+          "nombre": "Carro + Freno Suave Corredizo",
+          "codigo": "",
+          "tipoInsumo": "MATERIAL",
+          "precio": 25.0,
+          "unidad": "Pza",
+          "nota": "Índice ArqOn: 1 aporte de usuario (precio de referencia)",
+          "idCanonico": "carro_freno_suave_corredizo_pza"
+        },
+        {
+          "nombre": "Riel Superior/Inferior Doble Aluminio 2,70m",
+          "codigo": "",
+          "tipoInsumo": "MATERIAL",
+          "precio": 45.0,
+          "unidad": "ml",
+          "nota": "Índice ArqOn: 1 aporte de usuario (precio de referencia)",
+          "idCanonico": "riel_superior_inferior_doble_aluminio_2_70m_ml"
+        },
+        {
+          "nombre": "Bisagra inox 110º cierre suave",
+          "codigo": "",
+          "tipoInsumo": "MATERIAL",
+          "precio": 15.0,
+          "unidad": "Pza",
+          "nota": "Índice ArqOn: 1 aporte de usuario (precio de referencia)",
+          "idCanonico": "bisagra_inox_110_cierre_suave_pza"
+        },
+        {
+          "nombre": "Soporte escuadra reforzada 200mm",
+          "codigo": "",
+          "tipoInsumo": "MATERIAL",
+          "precio": 6.0,
+          "unidad": "Pza",
+          "nota": "Índice ArqOn: 1 aporte de usuario (precio de referencia)",
+          "idCanonico": "soporte_escuadra_reforzada_200mm_pza"
+        },
+        {
+          "nombre": "Tornillería, tarugos y sistema French Cleat",
+          "codigo": "",
+          "tipoInsumo": "MATERIAL",
+          "precio": 18.0,
+          "unidad": "Glb",
+          "nota": "Índice ArqOn: 1 aporte de usuario (precio de referencia)",
+          "idCanonico": "tornilleria_tarugos_y_sistema_french_cleat_glb"
+        },
+        {
+          "nombre": "Perfil tirador aluminio tipo J 20mm",
+          "codigo": "",
+          "tipoInsumo": "MATERIAL",
+          "precio": 22.0,
+          "unidad": "ml",
+          "nota": "Índice ArqOn: 1 aporte de usuario (precio de referencia)",
+          "idCanonico": "perfil_tirador_aluminio_tipo_j_20mm_ml"
+        },
+        {
+          "nombre": "Bisagra cangrejo 110° cierre suave niquelada",
+          "codigo": "",
+          "tipoInsumo": "MATERIAL",
+          "precio": 15.0,
+          "unidad": "Pza",
+          "nota": "Índice ArqOn: 1 aporte de usuario (precio de referencia)",
+          "idCanonico": "bisagra_cangrejo_110_cierre_suave_niquelada_pza"
+        },
+        {
+          "nombre": "Tornillos Spax 3.5x16, 4x30, tarugos y tapa tornillo",
+          "codigo": "",
+          "tipoInsumo": "MATERIAL",
+          "precio": 10.0,
+          "unidad": "Glb",
+          "nota": "Índice ArqOn: 1 aporte de usuario (precio de referencia)",
+          "idCanonico": "tornillos_spax_3_5x16_4x30_tarugos_y_tapa_tornillo_glb"
+        },
+        {
+          "nombre": "Tirador aluminio lineal 128mm - Gris plomo",
+          "codigo": "",
+          "tipoInsumo": "MATERIAL",
+          "precio": 12.0,
+          "unidad": "Pza",
+          "nota": "Índice ArqOn: 1 aporte de usuario (precio de referencia)",
+          "idCanonico": "tirador_aluminio_lineal_128mm_gris_plomo_pza"
+        },
+        {
+          "nombre": "Corredera telescópica 50cm zincada - Par (45kg)",
+          "codigo": "",
+          "tipoInsumo": "MATERIAL",
+          "precio": 28.0,
+          "unidad": "Juego",
+          "nota": "Índice ArqOn: 1 aporte de usuario (precio de referencia)",
+          "idCanonico": "corredera_telescopica_50cm_zincada_par_45kg_juego"
+        },
+        {
+          "nombre": "Tapacanto PVC 0,45x22mm Gris Arcilla pre-encolado",
+          "codigo": "",
+          "tipoInsumo": "MATERIAL",
+          "precio": 3.5,
+          "unidad": "ml",
+          "nota": "Índice ArqOn: 1 aporte de usuario (precio de referencia)",
+          "idCanonico": "tapacanto_pvc_0_45x22mm_gris_arcilla_pre_encolado_ml"
+        },
+        {
+          "nombre": "Tablero Polímero Gris Arcilla 18mm (2,40x1,20)",
+          "codigo": "",
+          "tipoInsumo": "MATERIAL",
+          "precio": 350.0,
+          "unidad": "m2",
+          "nota": "Índice ArqOn: 1 aporte de usuario (precio de referencia)",
+          "idCanonico": "tablero_polimero_gris_arcilla_18mm_2_40x1_20_m2"
+        },
+        {
+          "nombre": "MDF Melamina Gris Arcilla 18mm (2,60x1,83)",
+          "codigo": "",
+          "tipoInsumo": "MATERIAL",
+          "precio": 232.0,
+          "unidad": "m2",
+          "nota": "Índice ArqOn: 1 aporte de usuario (precio de referencia)",
+          "idCanonico": "mdf_melamina_gris_arcilla_18mm_2_60x1_83_m2"
+        },
+        {
+          "nombre": "MDP Melamina Gris Arcilla 18mm (2,60x1,83)",
+          "codigo": "",
+          "tipoInsumo": "MATERIAL",
+          "precio": 190.0,
+          "unidad": "m2",
+          "nota": "Índice ArqOn: 1 aporte de usuario (precio de referencia)",
+          "idCanonico": "mdp_melamina_gris_arcilla_18mm_2_60x1_83_m2"
+        },
+        {
+          "nombre": "Melamina 18mm color madera RH (2,75x1,83)",
+          "codigo": "",
+          "tipoInsumo": "MATERIAL",
+          "precio": 165.0,
+          "unidad": "m2",
+          "nota": "Índice ArqOn: 1 aporte de usuario (precio de referencia)",
+          "idCanonico": "melamina_18mm_color_madera_rh_2_75x1_83_m2"
+        },
+        {
+          "nombre": "Especialista Steel Frame",
+          "codigo": "",
+          "tipoInsumo": "MANO_DE_OBRA",
+          "precio": 35.0,
+          "unidad": "Hr",
+          "nota": "Índice ArqOn: 1 aporte de usuario (precio de referencia)",
+          "idCanonico": "mo_especialista_steel_frame"
+        },
+        {
+          "nombre": "Ducha Lorenzetti",
+          "codigo": "",
+          "tipoInsumo": "MATERIAL",
+          "precio": 900.0,
+          "unidad": "Pza",
+          "nota": "Índice ArqOn: 1 aporte de usuario (precio de referencia)",
+          "idCanonico": "ducha_lorenzetti_pza"
+        },
+        {
+          "nombre": "Griferia para Lavamano",
+          "codigo": "",
+          "tipoInsumo": "MATERIAL",
+          "precio": 350.0,
+          "unidad": "Pza",
+          "nota": "Índice ArqOn: 1 aporte de usuario (precio de referencia)",
+          "idCanonico": "griferia_para_lavamano_pza"
+        },
+        {
+          "nombre": "Griferia para Lavaplatos",
+          "codigo": "",
+          "tipoInsumo": "MATERIAL",
+          "precio": 300.0,
+          "unidad": "Pza",
+          "nota": "Índice ArqOn: 1 aporte de usuario (precio de referencia)",
+          "idCanonico": "griferia_para_lavaplatos_pza"
+        },
+        {
+          "nombre": "Cuello de Cera FV",
+          "codigo": "",
+          "tipoInsumo": "MATERIAL",
+          "precio": 50.0,
+          "unidad": "Pza",
+          "nota": "Índice ArqOn: 1 aporte de usuario (precio de referencia)",
+          "idCanonico": "cuello_de_cera_fv_pza"
+        },
+        {
+          "nombre": "Inodoro Deca",
+          "codigo": "",
+          "tipoInsumo": "MATERIAL",
+          "precio": 1900.0,
+          "unidad": "Pza",
+          "nota": "Índice ArqOn: 1 aporte de usuario (precio de referencia)",
+          "idCanonico": "inodoro_deca_pza"
+        },
+        {
+          "nombre": "Ventanas 8mm C/ Perfiles de Aluminio",
+          "codigo": "",
+          "tipoInsumo": "MATERIAL",
+          "precio": 686.67,
+          "unidad": "m2",
+          "nota": "Índice ArqOn: 1 aporte de usuario (precio de referencia)",
+          "idCanonico": "ventanas_8mm_c_perfiles_de_aluminio_m2"
+        },
+        {
+          "nombre": "Puertas Blindex 10mm C/ Perfiles de Aluminio",
+          "codigo": "",
+          "tipoInsumo": "MATERIAL",
+          "precio": 770.0,
+          "unidad": "m2",
+          "nota": "Índice ArqOn: 1 aporte de usuario (precio de referencia)",
+          "idCanonico": "puertas_blindex_10mm_c_perfiles_de_aluminio_m2"
+        },
+        {
+          "nombre": "Ayudante de Carpintero",
+          "codigo": "",
+          "tipoInsumo": "MANO_DE_OBRA",
+          "precio": 12.0,
+          "unidad": "Hr",
+          "nota": "Índice ArqOn: 1 aporte de usuario (precio de referencia)",
+          "idCanonico": "mo_ayudante_de_carpintero"
+        },
+        {
+          "nombre": "Rodillo",
+          "codigo": "",
+          "tipoInsumo": "MATERIAL",
+          "precio": 45.0,
+          "unidad": "Pza",
+          "nota": "Índice ArqOn: 1 aporte de usuario (precio de referencia)",
+          "idCanonico": "rodillo_pza"
+        },
+        {
+          "nombre": "Cenefa de Yeso para Alero + Andamios",
+          "codigo": "",
+          "tipoInsumo": "MATERIAL",
+          "precio": 75.0,
+          "unidad": "m",
+          "nota": "Índice ArqOn: 1 aporte de usuario (precio de referencia)",
+          "idCanonico": "cenefa_de_yeso_para_alero_andamios_m"
+        },
+        {
+          "nombre": "Placa de Yeso (0.60 x 0.60) + Accesorios",
+          "codigo": "",
+          "tipoInsumo": "MATERIAL",
+          "precio": 36.0,
+          "unidad": "m2",
+          "nota": "Índice ArqOn: 1 aporte de usuario (precio de referencia)",
+          "idCanonico": "placa_de_yeso_0_60_x_0_60_accesorios_m2"
+        },
+        {
+          "nombre": "Hidrolavadora",
+          "codigo": "",
+          "tipoInsumo": "HERRAMIENTA",
+          "precio": 12.0,
+          "unidad": "Hr",
+          "nota": "Índice ArqOn: 1 aporte de usuario (precio de referencia)",
+          "idCanonico": "hidrolavadora_hr"
+        },
+        {
+          "nombre": "Clavos para Calamina de 3\" con cabeza de plomo",
+          "codigo": "",
+          "tipoInsumo": "MATERIAL",
+          "precio": 17.0,
+          "unidad": "Kg",
+          "nota": "Índice ArqOn: 1 aporte de usuario (precio de referencia)",
+          "idCanonico": "clavos_para_calamina_de_3_con_cabeza_de_plomo_kg"
+        },
+        {
+          "nombre": "Clavos 4\"",
+          "codigo": "",
+          "tipoInsumo": "MATERIAL",
+          "precio": 17.0,
+          "unidad": "Kg",
+          "nota": "Índice ArqOn: 1 aporte de usuario (precio de referencia)",
+          "idCanonico": "clavos_4_kg"
+        },
+        {
+          "nombre": "Clavo 2.5\"",
+          "codigo": "",
+          "tipoInsumo": "MATERIAL",
+          "precio": 15.0,
+          "unidad": "Kg",
+          "nota": "Índice ArqOn: 1 aporte de usuario (precio de referencia)",
+          "idCanonico": "clavo_2_5_kg"
+        },
+        {
+          "nombre": "Clavos 3\"",
+          "codigo": "",
+          "tipoInsumo": "MATERIAL",
+          "precio": 17.0,
+          "unidad": "Kg",
+          "nota": "Índice ArqOn: 1 aporte de usuario (precio de referencia)",
+          "idCanonico": "clavos_3_kg"
+        },
+        {
+          "nombre": "Pintura Impermeabilizante para Piscinas",
+          "codigo": "",
+          "tipoInsumo": "MATERIAL",
+          "precio": 71.11,
+          "unidad": "L",
+          "nota": "Índice ArqOn: 1 aporte de usuario (precio de referencia)",
+          "idCanonico": "pintura_impermeabilizante_para_piscinas_l"
+        },
+        {
+          "nombre": "Pintura Latex Tropical",
+          "codigo": "",
+          "tipoInsumo": "MATERIAL",
+          "precio": 19.44,
+          "unidad": "L",
+          "nota": "Índice ArqOn: 1 aporte de usuario (precio de referencia)",
+          "idCanonico": "pintura_latex_tropical_l"
+        },
+        {
+          "nombre": "Pintura Exterior Sol y Lluvia",
+          "codigo": "",
+          "tipoInsumo": "MATERIAL",
+          "precio": 30.0,
+          "unidad": "L",
+          "nota": "Índice ArqOn: 1 aporte de usuario (precio de referencia)",
+          "idCanonico": "pintura_exterior_sol_y_lluvia_l"
+        },
+        {
+          "nombre": "Cemento Cola",
+          "codigo": "",
+          "tipoInsumo": "MATERIAL",
+          "precio": 5.7,
+          "unidad": "Kg",
+          "nota": "Índice ArqOn: 2 aportes de usuarios (precio de referencia)",
+          "idCanonico": "cemento_cola_kg"
+        },
+        {
+          "nombre": "Teja Ondulada Color Rojo",
+          "codigo": "",
+          "tipoInsumo": "MATERIAL",
+          "precio": 55.0,
+          "unidad": "m2",
+          "nota": "Índice ArqOn: 1 aporte de usuario (precio de referencia)",
+          "idCanonico": "teja_ondulada_color_rojo_m2"
+        },
+        {
+          "nombre": "1",
+          "codigo": "",
+          "tipoInsumo": "MATERIAL",
+          "precio": 14.0,
+          "unidad": "L",
+          "nota": "Índice ArqOn: 1 aporte de usuario (precio de referencia)",
+          "idCanonico": "1_l"
+        },
+        {
+          "nombre": "Pallet de madera",
+          "codigo": "",
+          "tipoInsumo": "MATERIAL",
+          "precio": 35.0,
+          "unidad": "Pza",
+          "nota": "Índice ArqOn: 1 aporte de usuario (precio de referencia)",
+          "idCanonico": "pallet_de_madera_pza"
+        },
+        {
+          "nombre": "Hilo Nylon de Albañil",
+          "codigo": "",
+          "tipoInsumo": "MATERIAL",
+          "precio": 15.0,
+          "unidad": "Pza",
+          "nota": "Índice ArqOn: 1 aporte de usuario (precio de referencia)",
+          "idCanonico": "hilo_nylon_de_albanil_pza"
+        },
+        {
+          "nombre": "Disco de Desgaste",
+          "codigo": "",
+          "tipoInsumo": "MATERIAL",
+          "precio": 100.0,
+          "unidad": "Pza",
+          "nota": "Índice ArqOn: 1 aporte de usuario (precio de referencia)",
+          "idCanonico": "disco_de_desgaste_pza"
+        },
+        {
+          "nombre": "Puerta Madera Cocina (90x250)",
+          "codigo": "",
+          "tipoInsumo": "MATERIAL",
+          "precio": 500.0,
+          "unidad": "Pza",
+          "nota": "Índice ArqOn: 1 aporte de usuario (precio de referencia)",
+          "idCanonico": "puerta_madera_cocina_90x250_pza"
+        },
+        {
+          "nombre": "Puerta Madera Interior (70x210)",
+          "codigo": "",
+          "tipoInsumo": "MATERIAL",
+          "precio": 450.0,
+          "unidad": "Pza",
+          "nota": "Índice ArqOn: 1 aporte de usuario (precio de referencia)",
+          "idCanonico": "puerta_madera_interior_70x210_pza"
+        },
+        {
+          "nombre": "Puerta Madera Ingreso (100x250)",
+          "codigo": "",
+          "tipoInsumo": "MATERIAL",
+          "precio": 700.0,
+          "unidad": "Pza",
+          "nota": "Índice ArqOn: 1 aporte de usuario (precio de referencia)",
+          "idCanonico": "puerta_madera_ingreso_100x250_pza"
+        },
+        {
+          "nombre": "Puerta Madera Baño (70x250) con Tragaluz",
+          "codigo": "",
+          "tipoInsumo": "MATERIAL",
+          "precio": 500.0,
+          "unidad": "Pza",
+          "nota": "Índice ArqOn: 1 aporte de usuario (precio de referencia)",
+          "idCanonico": "puerta_madera_bano_70x250_con_tragaluz_pza"
+        },
+        {
+          "nombre": "Puerta madera Interior (90x250)",
+          "codigo": "",
+          "tipoInsumo": "MATERIAL",
+          "precio": 650.0,
+          "unidad": "Pza",
+          "nota": "Índice ArqOn: 1 aporte de usuario (precio de referencia)",
+          "idCanonico": "puerta_madera_interior_90x250_pza"
+        },
+        {
+          "nombre": "Marco Madera Cajon",
+          "codigo": "",
+          "tipoInsumo": "MATERIAL",
+          "precio": 65.0,
+          "unidad": "ml",
+          "nota": "Índice ArqOn: 1 aporte de usuario (precio de referencia)",
+          "idCanonico": "marco_madera_cajon_ml"
+        },
+        {
+          "nombre": "Cielo Falso Drywall (estructura y placas)",
+          "codigo": "",
+          "tipoInsumo": "MATERIAL",
+          "precio": 90.0,
+          "unidad": "m2",
+          "nota": "Índice ArqOn: 1 aporte de usuario (precio de referencia)",
+          "idCanonico": "cielo_falso_drywall_estructura_y_placas_m2"
+        },
+        {
+          "nombre": "Arido",
+          "codigo": "",
+          "tipoInsumo": "MATERIAL",
+          "precio": 50.0,
+          "unidad": "m3",
+          "nota": "Índice ArqOn: 1 aporte de usuario (precio de referencia)",
+          "idCanonico": "arido_m3"
+        },
+        {
+          "nombre": "Madera Ochoó (Soleras y Testeros)",
+          "codigo": "",
+          "tipoInsumo": "MATERIAL",
+          "precio": 9.0,
+          "unidad": "p2",
+          "nota": "Índice ArqOn: 1 aporte de usuario (precio de referencia)",
+          "idCanonico": "madera_ochoo_soleras_y_testeros_p2"
+        },
+        {
+          "nombre": "Material para acometida eléctrica",
+          "codigo": "",
+          "tipoInsumo": "MATERIAL",
+          "precio": 500.0,
+          "unidad": "Glb",
+          "nota": "Índice ArqOn: 1 aporte de usuario (precio de referencia)",
+          "idCanonico": "material_para_acometida_electrica_glb"
+        },
+        {
+          "nombre": "Placas de Yeso 60x60",
+          "codigo": "",
+          "tipoInsumo": "MATERIAL",
+          "precio": 28.8,
+          "unidad": "Pza",
+          "nota": "Índice ArqOn: 1 aporte de usuario (precio de referencia)",
+          "idCanonico": "placas_de_yeso_60x60_pza"
+        },
+        {
+          "nombre": "Cercha galvanizada Cubierta",
+          "codigo": "",
+          "tipoInsumo": "MATERIAL",
+          "precio": 210.0,
+          "unidad": "m2",
+          "nota": "Índice ArqOn: 1 aporte de usuario (precio de referencia)",
+          "idCanonico": "cercha_galvanizada_cubierta_m2"
+        },
+        {
+          "nombre": "Enchape Refractario",
+          "codigo": "",
+          "tipoInsumo": "MATERIAL",
+          "precio": 2.5,
+          "unidad": "Pza",
+          "nota": "Índice ArqOn: 1 aporte de usuario (precio de referencia)",
+          "idCanonico": "enchape_refractario_pza"
+        },
+        {
+          "nombre": "Silicona Transparente Mate",
+          "codigo": "",
+          "tipoInsumo": "MATERIAL",
+          "precio": 50.0,
+          "unidad": "L",
+          "nota": "Índice ArqOn: 1 aporte de usuario (precio de referencia)",
+          "idCanonico": "silicona_transparente_mate_l"
+        },
+        {
+          "nombre": "Zocalo PVC h=15cm",
+          "codigo": "",
+          "tipoInsumo": "MATERIAL",
+          "precio": 10.0,
+          "unidad": "m",
+          "nota": "Índice ArqOn: 1 aporte de usuario (precio de referencia)",
+          "idCanonico": "zocalo_pvc_h_15cm_m"
+        },
+        {
+          "nombre": "Piso Ceramica Nacional",
+          "codigo": "",
+          "tipoInsumo": "MATERIAL",
+          "precio": 70.0,
+          "unidad": "m2",
+          "nota": "Índice ArqOn: 1 aporte de usuario (precio de referencia)",
+          "idCanonico": "piso_ceramica_nacional_m2"
+        },
+        {
+          "nombre": "Ladrillo Pavic Vehicular",
+          "codigo": "",
+          "tipoInsumo": "MATERIAL",
+          "precio": 1.5,
+          "unidad": "Pza",
+          "nota": "Índice ArqOn: 1 aporte de usuario (precio de referencia)",
+          "idCanonico": "ladrillo_pavic_vehicular_pza"
+        },
+        {
+          "nombre": "Piso Ceramica no Esmaltada Nacional",
+          "codigo": "",
+          "tipoInsumo": "MATERIAL",
+          "precio": 70.0,
+          "unidad": "m2",
+          "nota": "Índice ArqOn: 1 aporte de usuario (precio de referencia)",
+          "idCanonico": "piso_ceramica_no_esmaltada_nacional_m2"
+        },
+        {
+          "nombre": "Junta Color",
+          "codigo": "",
+          "tipoInsumo": "MATERIAL",
+          "precio": 7.0,
+          "unidad": "Kg",
+          "nota": "Índice ArqOn: 1 aporte de usuario (precio de referencia)",
+          "idCanonico": "junta_color_kg"
+        },
+        {
+          "nombre": "Cemento Cola Ceramica",
+          "codigo": "",
+          "tipoInsumo": "MATERIAL",
+          "precio": 2.0,
+          "unidad": "Kg",
+          "nota": "Índice ArqOn: 1 aporte de usuario (precio de referencia)",
+          "idCanonico": "cemento_cola_ceramica_kg"
+        },
+        {
+          "nombre": "Porcelanato Pulido Nacional",
+          "codigo": "",
+          "tipoInsumo": "MATERIAL",
+          "precio": 100.0,
+          "unidad": "m2",
+          "nota": "Índice ArqOn: 1 aporte de usuario (precio de referencia)",
+          "idCanonico": "porcelanato_pulido_nacional_m2"
+        },
+        {
+          "nombre": "Malla Electrosoldada 4.2mm 25x25",
+          "codigo": "",
+          "tipoInsumo": "MATERIAL",
+          "precio": 30.0,
+          "unidad": "m2",
+          "nota": "Índice ArqOn: 1 aporte de usuario (precio de referencia)",
+          "idCanonico": "malla_electrosoldada_4_2mm_25x25_m2"
+        },
+        {
+          "nombre": "Lija de Pared",
+          "codigo": "",
+          "tipoInsumo": "MATERIAL",
+          "precio": 8.0,
+          "unidad": "ml",
+          "nota": "Índice ArqOn: 1 aporte de usuario (precio de referencia)",
+          "idCanonico": "lija_de_pared_ml"
+        },
+        {
+          "nombre": "Ladillo Adobito INCERPAZ",
+          "codigo": "",
+          "tipoInsumo": "MATERIAL",
+          "precio": 1.4,
+          "unidad": "Pza",
+          "nota": "Índice ArqOn: 1 aporte de usuario (precio de referencia)",
+          "idCanonico": "ladillo_adobito_incerpaz_pza"
+        },
+        {
+          "nombre": "Canaletero",
+          "codigo": "",
+          "tipoInsumo": "MANO_DE_OBRA",
+          "precio": 25.0,
+          "unidad": "Hr",
+          "nota": "Índice ArqOn: 1 aporte de usuario (precio de referencia)",
+          "idCanonico": "mo_canaletero"
+        },
+        {
+          "nombre": "Barnizador",
+          "codigo": "",
+          "tipoInsumo": "MANO_DE_OBRA",
+          "precio": 16.0,
+          "unidad": "Hr",
+          "nota": "Índice ArqOn: 1 aporte de usuario (precio de referencia)",
+          "idCanonico": "mo_barnizador"
+        },
+        {
+          "nombre": "Ayudante soldador",
+          "codigo": "",
+          "tipoInsumo": "MANO_DE_OBRA",
+          "precio": 15.0,
+          "unidad": "Hr",
+          "nota": "Índice ArqOn: 1 aporte de usuario (precio de referencia)",
+          "idCanonico": "mo_ayudante_soldador"
+        },
+        {
+          "nombre": "Ayudante plomero",
+          "codigo": "",
+          "tipoInsumo": "MANO_DE_OBRA",
+          "precio": 15.0,
+          "unidad": "Hr",
+          "nota": "Índice ArqOn: 1 aporte de usuario (precio de referencia)",
+          "idCanonico": "mo_ayudante_plomero"
+        },
+        {
+          "nombre": "Ayudante electrico",
+          "codigo": "",
+          "tipoInsumo": "MANO_DE_OBRA",
+          "precio": 15.0,
+          "unidad": "Hr",
+          "nota": "Índice ArqOn: 1 aporte de usuario (precio de referencia)",
+          "idCanonico": "mo_ayudante_electrico"
+        },
+        {
+          "nombre": "Ayudante albañil",
+          "codigo": "",
+          "tipoInsumo": "MANO_DE_OBRA",
+          "precio": 15.0,
+          "unidad": "Hr",
+          "nota": "Índice ArqOn: 1 aporte de usuario (precio de referencia)",
+          "idCanonico": "mo_ayudante_albanil"
+        },
+        {
+          "nombre": "Soldador estructuras",
+          "codigo": "",
+          "tipoInsumo": "MANO_DE_OBRA",
+          "precio": 30.0,
+          "unidad": "Hr",
+          "nota": "Índice ArqOn: 1 aporte de usuario (precio de referencia)",
+          "idCanonico": "mo_soldador_estructuras"
+        },
+        {
+          "nombre": "Primer Asfaltico MEGAFLEX",
+          "codigo": "",
+          "tipoInsumo": "MATERIAL",
+          "precio": 29.5,
+          "unidad": "L",
+          "nota": "Índice ArqOn: 1 aporte de usuario (precio de referencia)",
+          "idCanonico": "primer_asfaltico_megaflex_l"
+        },
+        {
+          "nombre": "Membrana Asfaltica MEGAFLEX 3,5mm",
+          "codigo": "",
+          "tipoInsumo": "MATERIAL",
+          "precio": 36.0,
+          "unidad": "m2",
+          "nota": "Índice ArqOn: 1 aporte de usuario (precio de referencia)",
+          "idCanonico": "membrana_asfaltica_megaflex_3_5mm_m2"
+        },
+        {
+          "nombre": "Cemento Cola Piscina",
+          "codigo": "",
+          "tipoInsumo": "MATERIAL",
+          "precio": 2.5,
+          "unidad": "Kg",
+          "nota": "Índice ArqOn: 1 aporte de usuario (precio de referencia)",
+          "idCanonico": "cemento_cola_piscina_kg"
         }
       ],
       "nombreCorto": "Santa Cruz",
@@ -37626,6 +38481,51 @@
           "nota": "Alta 2026-10-22 · aporte de usuario (Índice ArqOn) — aplicada a las 9 ciudades (ajustar por ciudad con aportes)",
           "idCanonico": "alquiler_de_puntal_metalico_dia",
           "categoria": "Herramientas"
+        },
+        {
+          "nombre": "Retiro de machimbre y maderamen",
+          "codigo": "",
+          "tipoInsumo": "MATERIAL",
+          "precio": 10.0,
+          "unidad": "m2",
+          "nota": "Índice ArqOn: 1 aporte de usuario (precio de referencia)",
+          "idCanonico": "retiro_de_machimbre_y_maderamen_m2"
+        },
+        {
+          "nombre": "Ceramica de Pared",
+          "codigo": "",
+          "tipoInsumo": "MATERIAL",
+          "precio": 55.0,
+          "unidad": "m2",
+          "nota": "Índice ArqOn: 1 aporte de usuario (precio de referencia)",
+          "idCanonico": "ceramica_de_pared_m2"
+        },
+        {
+          "nombre": "Ceramica Nacional 41x41",
+          "codigo": "",
+          "tipoInsumo": "MATERIAL",
+          "precio": 55.0,
+          "unidad": "m2",
+          "nota": "Índice ArqOn: 1 aporte de usuario (precio de referencia)",
+          "idCanonico": "ceramica_nacional_41x41_m2"
+        },
+        {
+          "nombre": "Traslado de insumos",
+          "codigo": "",
+          "tipoInsumo": "MATERIAL",
+          "precio": 2003.0,
+          "unidad": "Glb",
+          "nota": "Índice ArqOn: 1 aporte de usuario (precio de referencia)",
+          "idCanonico": "traslado_de_insumos_glb"
+        },
+        {
+          "nombre": "Campamento de operaciones",
+          "codigo": "",
+          "tipoInsumo": "MATERIAL",
+          "precio": 2000.0,
+          "unidad": "Glb",
+          "nota": "Índice ArqOn: 1 aporte de usuario (precio de referencia)",
+          "idCanonico": "campamento_de_operaciones_glb"
         }
       ],
       "nombreCorto": "Oruro",
@@ -47033,6 +47933,24 @@
           "nota": "Alta 2026-10-22 · aporte de usuario (Índice ArqOn) — aplicada a las 9 ciudades (ajustar por ciudad con aportes)",
           "idCanonico": "alquiler_de_puntal_metalico_dia",
           "categoria": "Herramientas"
+        },
+        {
+          "nombre": "Traslado de insumos",
+          "codigo": "",
+          "tipoInsumo": "MATERIAL",
+          "precio": 3000.0,
+          "unidad": "Glb",
+          "nota": "Índice ArqOn: 1 aporte de usuario (precio de referencia)",
+          "idCanonico": "traslado_de_insumos_glb"
+        },
+        {
+          "nombre": "Campamento de operaciones",
+          "codigo": "",
+          "tipoInsumo": "MATERIAL",
+          "precio": 1000.0,
+          "unidad": "Glb",
+          "nota": "Índice ArqOn: 1 aporte de usuario (precio de referencia)",
+          "idCanonico": "campamento_de_operaciones_glb"
         }
       ],
       "nombreCorto": "Potosí",
@@ -56440,6 +57358,1014 @@
           "nota": "Alta 2026-10-22 · aporte de usuario (Índice ArqOn) — aplicada a las 9 ciudades (ajustar por ciudad con aportes)",
           "idCanonico": "alquiler_de_puntal_metalico_dia",
           "categoria": "Herramientas"
+        },
+        {
+          "nombre": "Box de Ducha de Vidrio Templado 10mm",
+          "codigo": "",
+          "tipoInsumo": "MATERIAL",
+          "precio": 620.0,
+          "unidad": "m2",
+          "nota": "Índice ArqOn: 1 aporte de usuario (precio de referencia)",
+          "idCanonico": "box_de_ducha_de_vidrio_templado_10mm_m2"
+        },
+        {
+          "nombre": "Masilla para Juntas 28kg",
+          "codigo": "",
+          "tipoInsumo": "MATERIAL",
+          "precio": 12.0,
+          "unidad": "Kg",
+          "nota": "Índice ArqOn: 1 aporte de usuario (precio de referencia)",
+          "idCanonico": "masilla_para_juntas_28kg_kg"
+        },
+        {
+          "nombre": "Arenilla",
+          "codigo": "",
+          "tipoInsumo": "MATERIAL",
+          "precio": 310.0,
+          "unidad": "m3",
+          "nota": "Índice ArqOn: 1 aporte de usuario (precio de referencia)",
+          "idCanonico": "arenilla_m3"
+        },
+        {
+          "nombre": "Rotomartillo Eléctrico",
+          "codigo": "",
+          "tipoInsumo": "HERRAMIENTA",
+          "precio": 25.0,
+          "unidad": "Hr",
+          "nota": "Índice ArqOn: 1 aporte de usuario (precio de referencia)",
+          "idCanonico": "rotomartillo_electrico_hr"
+        },
+        {
+          "nombre": "Sumidero Para Ducha",
+          "codigo": "",
+          "tipoInsumo": "MATERIAL",
+          "precio": 200.0,
+          "unidad": "Pza",
+          "nota": "Índice ArqOn: 1 aporte de usuario (precio de referencia)",
+          "idCanonico": "sumidero_para_ducha_pza"
+        },
+        {
+          "nombre": "Tee PVC SDR41 Ø4\"",
+          "codigo": "",
+          "tipoInsumo": "MATERIAL",
+          "precio": 30.0,
+          "unidad": "Pza",
+          "nota": "Índice ArqOn: 1 aporte de usuario (precio de referencia)",
+          "idCanonico": "tee_pvc_sdr41_4_pza"
+        },
+        {
+          "nombre": "Tee PVC Ø2\" (Blanco)",
+          "codigo": "",
+          "tipoInsumo": "MATERIAL",
+          "precio": 7.5,
+          "unidad": "Pza",
+          "nota": "Índice ArqOn: 1 aporte de usuario (precio de referencia)",
+          "idCanonico": "tee_pvc_2_blanco_pza"
+        },
+        {
+          "nombre": "Tee PVC Ø1 1/2\" (Blanco)",
+          "codigo": "",
+          "tipoInsumo": "MATERIAL",
+          "precio": 5.5,
+          "unidad": "Pza",
+          "nota": "Índice ArqOn: 1 aporte de usuario (precio de referencia)",
+          "idCanonico": "tee_pvc_1_1_2_blanco_pza"
+        },
+        {
+          "nombre": "Mezclador para Ducha (Empotrado) + Regadera",
+          "codigo": "",
+          "tipoInsumo": "MATERIAL",
+          "precio": 1400.0,
+          "unidad": "Pza",
+          "nota": "Índice ArqOn: 1 aporte de usuario (precio de referencia)",
+          "idCanonico": "mezclador_para_ducha_empotrado_regadera_pza"
+        },
+        {
+          "nombre": "Llave Esférica PVC SCH40 Ø 40 mm (Piscina)",
+          "codigo": "",
+          "tipoInsumo": "MATERIAL",
+          "precio": 115.0,
+          "unidad": "Pza",
+          "nota": "Índice ArqOn: 1 aporte de usuario (precio de referencia)",
+          "idCanonico": "llave_esferica_pvc_sch40_40_mm_piscina_pza"
+        },
+        {
+          "nombre": "Llave Esférica PVC SCH40 Ø 50 mm (Piscina)",
+          "codigo": "",
+          "tipoInsumo": "MATERIAL",
+          "precio": 155.0,
+          "unidad": "Pza",
+          "nota": "Índice ArqOn: 1 aporte de usuario (precio de referencia)",
+          "idCanonico": "llave_esferica_pvc_sch40_50_mm_piscina_pza"
+        },
+        {
+          "nombre": "Llave de paso de Ø3/4\"media vuelta",
+          "codigo": "",
+          "tipoInsumo": "MATERIAL",
+          "precio": 85.0,
+          "unidad": "Pza",
+          "nota": "Índice ArqOn: 1 aporte de usuario (precio de referencia)",
+          "idCanonico": "llave_de_paso_de_3_4_media_vuelta_pza"
+        },
+        {
+          "nombre": "Lavamanos de Loza (Sobreponer / Empotrar)",
+          "codigo": "",
+          "tipoInsumo": "MATERIAL",
+          "precio": 500.0,
+          "unidad": "Pza",
+          "nota": "Índice ArqOn: 1 aporte de usuario (precio de referencia)",
+          "idCanonico": "lavamanos_de_loza_sobreponer_empotrar_pza"
+        },
+        {
+          "nombre": "Lavaplatos Metálico 2 Fosas 1 Fregadero + Acc.",
+          "codigo": "",
+          "tipoInsumo": "MATERIAL",
+          "precio": 2000.0,
+          "unidad": "Pza",
+          "nota": "Índice ArqOn: 1 aporte de usuario (precio de referencia)",
+          "idCanonico": "lavaplatos_metalico_2_fosas_1_fregadero_acc_pza"
+        },
+        {
+          "nombre": "Flotador p/Tanque de Cisterna",
+          "codigo": "",
+          "tipoInsumo": "MATERIAL",
+          "precio": 180.0,
+          "unidad": "Juego",
+          "nota": "Índice ArqOn: 1 aporte de usuario (precio de referencia)",
+          "idCanonico": "flotador_p_tanque_de_cisterna_juego"
+        },
+        {
+          "nombre": "Inodoro de Tanque Bajo",
+          "codigo": "",
+          "tipoInsumo": "MATERIAL",
+          "precio": 1800.0,
+          "unidad": "Pza",
+          "nota": "Índice ArqOn: 1 aporte de usuario (precio de referencia)",
+          "idCanonico": "inodoro_de_tanque_bajo_pza"
+        },
+        {
+          "nombre": "Griferia para Lavaplatos (al Mesón)",
+          "codigo": "",
+          "tipoInsumo": "MATERIAL",
+          "precio": 850.0,
+          "unidad": "Pza",
+          "nota": "Índice ArqOn: 1 aporte de usuario (precio de referencia)",
+          "idCanonico": "griferia_para_lavaplatos_al_meson_pza"
+        },
+        {
+          "nombre": "Grifería para Lavamanos",
+          "codigo": "",
+          "tipoInsumo": "MATERIAL",
+          "precio": 580.0,
+          "unidad": "Pza",
+          "nota": "Índice ArqOn: 1 aporte de usuario (precio de referencia)",
+          "idCanonico": "griferia_para_lavamanos_pza"
+        },
+        {
+          "nombre": "Inodoro de Tanque Bajo Loza + Asiento + Herraje",
+          "codigo": "",
+          "tipoInsumo": "MATERIAL",
+          "precio": 1800.0,
+          "unidad": "Pza",
+          "nota": "Índice ArqOn: 1 aporte de usuario (precio de referencia)",
+          "idCanonico": "inodoro_de_tanque_bajo_loza_asiento_herraje_pza"
+        },
+        {
+          "nombre": "Fuente 12V 2A Exterior CA-24/EE",
+          "codigo": "",
+          "tipoInsumo": "MATERIAL",
+          "precio": 145.0,
+          "unidad": "Pza",
+          "nota": "Índice ArqOn: 1 aporte de usuario (precio de referencia)",
+          "idCanonico": "fuente_12v_2a_exterior_ca_24_ee_pza"
+        },
+        {
+          "nombre": "Pantalla IP p/Video Portero",
+          "codigo": "",
+          "tipoInsumo": "MATERIAL",
+          "precio": 1650.0,
+          "unidad": "Pza",
+          "nota": "Índice ArqOn: 1 aporte de usuario (precio de referencia)",
+          "idCanonico": "pantalla_ip_p_video_portero_pza"
+        },
+        {
+          "nombre": "Video Portero IP Ojo de Pez",
+          "codigo": "",
+          "tipoInsumo": "MATERIAL",
+          "precio": 3800.0,
+          "unidad": "Juego",
+          "nota": "Índice ArqOn: 1 aporte de usuario (precio de referencia)",
+          "idCanonico": "video_portero_ip_ojo_de_pez_juego"
+        },
+        {
+          "nombre": "Disco Duro Interno p/video Gravador Digital 1TB",
+          "codigo": "",
+          "tipoInsumo": "MATERIAL",
+          "precio": 825.0,
+          "unidad": "Pza",
+          "nota": "Índice ArqOn: 1 aporte de usuario (precio de referencia)",
+          "idCanonico": "disco_duro_interno_p_video_gravador_digital_1tb_pza"
+        },
+        {
+          "nombre": "Caja de Registro de Sobreponer 4\"x4\" Blanca",
+          "codigo": "",
+          "tipoInsumo": "MATERIAL",
+          "precio": 15.0,
+          "unidad": "Pza",
+          "nota": "Índice ArqOn: 1 aporte de usuario (precio de referencia)",
+          "idCanonico": "caja_de_registro_de_sobreponer_4_x4_blanca_pza"
+        },
+        {
+          "nombre": "Switch 8 Puertos POE",
+          "codigo": "",
+          "tipoInsumo": "MATERIAL",
+          "precio": 1325.0,
+          "unidad": "Pza",
+          "nota": "Índice ArqOn: 1 aporte de usuario (precio de referencia)",
+          "idCanonico": "switch_8_puertos_poe_pza"
+        },
+        {
+          "nombre": "DVR de 4 canales Turbo HD",
+          "codigo": "",
+          "tipoInsumo": "MATERIAL",
+          "precio": 1371.0,
+          "unidad": "Pza",
+          "nota": "Índice ArqOn: 1 aporte de usuario (precio de referencia)",
+          "idCanonico": "dvr_de_4_canales_turbo_hd_pza"
+        },
+        {
+          "nombre": "Cámara Domo IP 4MP",
+          "codigo": "",
+          "tipoInsumo": "MATERIAL",
+          "precio": 1450.0,
+          "unidad": "Pza",
+          "nota": "Índice ArqOn: 1 aporte de usuario (precio de referencia)",
+          "idCanonico": "camara_domo_ip_4mp_pza"
+        },
+        {
+          "nombre": "Cámara Bala IP 4MP (2.8mm)",
+          "codigo": "",
+          "tipoInsumo": "MATERIAL",
+          "precio": 1250.0,
+          "unidad": "Pza",
+          "nota": "Índice ArqOn: 1 aporte de usuario (precio de referencia)",
+          "idCanonico": "camara_bala_ip_4mp_2_8mm_pza"
+        },
+        {
+          "nombre": "Cable UTP Cat 6 30% Cu.",
+          "codigo": "",
+          "tipoInsumo": "MATERIAL",
+          "precio": 3.0,
+          "unidad": "m",
+          "nota": "Índice ArqOn: 1 aporte de usuario (precio de referencia)",
+          "idCanonico": "cable_utp_cat_6_30_cu_m"
+        },
+        {
+          "nombre": "Terminal de Cu. Punta Hueca 2.50 mm2",
+          "codigo": "",
+          "tipoInsumo": "MATERIAL",
+          "precio": 0.8,
+          "unidad": "Pza",
+          "nota": "Índice ArqOn: 1 aporte de usuario (precio de referencia)",
+          "idCanonico": "terminal_de_cu_punta_hueca_2_50_mm2_pza"
+        },
+        {
+          "nombre": "Terminal de Cu. Punta Hueca 4.00 mm2",
+          "codigo": "",
+          "tipoInsumo": "MATERIAL",
+          "precio": 0.9,
+          "unidad": "Pza",
+          "nota": "Índice ArqOn: 1 aporte de usuario (precio de referencia)",
+          "idCanonico": "terminal_de_cu_punta_hueca_4_00_mm2_pza"
+        },
+        {
+          "nombre": "Terminal de Cu. Punta Hueca 6 mm2",
+          "codigo": "",
+          "tipoInsumo": "MATERIAL",
+          "precio": 1.0,
+          "unidad": "Pza",
+          "nota": "Índice ArqOn: 1 aporte de usuario (precio de referencia)",
+          "idCanonico": "terminal_de_cu_punta_hueca_6_mm2_pza"
+        },
+        {
+          "nombre": "Terminal de Cu. Punta Hueca 10 mm2",
+          "codigo": "",
+          "tipoInsumo": "MATERIAL",
+          "precio": 3.5,
+          "unidad": "Pza",
+          "nota": "Índice ArqOn: 1 aporte de usuario (precio de referencia)",
+          "idCanonico": "terminal_de_cu_punta_hueca_10_mm2_pza"
+        },
+        {
+          "nombre": "Terminal de Cu. Punta Hueca 16 mm2",
+          "codigo": "",
+          "tipoInsumo": "MATERIAL",
+          "precio": 4.0,
+          "unidad": "Pza",
+          "nota": "Índice ArqOn: 1 aporte de usuario (precio de referencia)",
+          "idCanonico": "terminal_de_cu_punta_hueca_16_mm2_pza"
+        },
+        {
+          "nombre": "Terminal RJ45 de RED",
+          "codigo": "",
+          "tipoInsumo": "MATERIAL",
+          "precio": 6.0,
+          "unidad": "Pza",
+          "nota": "Índice ArqOn: 1 aporte de usuario (precio de referencia)",
+          "idCanonico": "terminal_rj45_de_red_pza"
+        },
+        {
+          "nombre": "Terminal Splitter Triple TV Cable",
+          "codigo": "",
+          "tipoInsumo": "MATERIAL",
+          "precio": 45.0,
+          "unidad": "Pza",
+          "nota": "Índice ArqOn: 1 aporte de usuario (precio de referencia)",
+          "idCanonico": "terminal_splitter_triple_tv_cable_pza"
+        },
+        {
+          "nombre": "Placa RED de Internet",
+          "codigo": "",
+          "tipoInsumo": "MATERIAL",
+          "precio": 27.5,
+          "unidad": "Pza",
+          "nota": "Índice ArqOn: 1 aporte de usuario (precio de referencia)",
+          "idCanonico": "placa_red_de_internet_pza"
+        },
+        {
+          "nombre": "Placa TV Cable",
+          "codigo": "",
+          "tipoInsumo": "MATERIAL",
+          "precio": 27.5,
+          "unidad": "Pza",
+          "nota": "Índice ArqOn: 1 aporte de usuario (precio de referencia)",
+          "idCanonico": "placa_tv_cable_pza"
+        },
+        {
+          "nombre": "Placa Tomacorriente Doble",
+          "codigo": "",
+          "tipoInsumo": "MATERIAL",
+          "precio": 27.5,
+          "unidad": "Pza",
+          "nota": "Índice ArqOn: 1 aporte de usuario (precio de referencia)",
+          "idCanonico": "placa_tomacorriente_doble_pza"
+        },
+        {
+          "nombre": "Placa Tomacorriente Simple",
+          "codigo": "",
+          "tipoInsumo": "MATERIAL",
+          "precio": 22.5,
+          "unidad": "Pza",
+          "nota": "Índice ArqOn: 1 aporte de usuario (precio de referencia)",
+          "idCanonico": "placa_tomacorriente_simple_pza"
+        },
+        {
+          "nombre": "Placa interruptor Triple",
+          "codigo": "",
+          "tipoInsumo": "MATERIAL",
+          "precio": 32.5,
+          "unidad": "Pza",
+          "nota": "Índice ArqOn: 1 aporte de usuario (precio de referencia)",
+          "idCanonico": "placa_interruptor_triple_pza"
+        },
+        {
+          "nombre": "Placa interruptor Doble",
+          "codigo": "",
+          "tipoInsumo": "MATERIAL",
+          "precio": 27.5,
+          "unidad": "Pza",
+          "nota": "Índice ArqOn: 1 aporte de usuario (precio de referencia)",
+          "idCanonico": "placa_interruptor_doble_pza"
+        },
+        {
+          "nombre": "Placa interruptor Conmutador Triple",
+          "codigo": "",
+          "tipoInsumo": "MATERIAL",
+          "precio": 32.5,
+          "unidad": "Pza",
+          "nota": "Índice ArqOn: 1 aporte de usuario (precio de referencia)",
+          "idCanonico": "placa_interruptor_conmutador_triple_pza"
+        },
+        {
+          "nombre": "Placa interruptor Conmutador Doble",
+          "codigo": "",
+          "tipoInsumo": "MATERIAL",
+          "precio": 27.5,
+          "unidad": "Pza",
+          "nota": "Índice ArqOn: 1 aporte de usuario (precio de referencia)",
+          "idCanonico": "placa_interruptor_conmutador_doble_pza"
+        },
+        {
+          "nombre": "Placa interruptor Conmutador Simple",
+          "codigo": "",
+          "tipoInsumo": "MATERIAL",
+          "precio": 22.5,
+          "unidad": "Pza",
+          "nota": "Índice ArqOn: 1 aporte de usuario (precio de referencia)",
+          "idCanonico": "placa_interruptor_conmutador_simple_pza"
+        },
+        {
+          "nombre": "Luminaria LED 36-50W de Sobreponer",
+          "codigo": "",
+          "tipoInsumo": "MATERIAL",
+          "precio": 230.0,
+          "unidad": "Pza",
+          "nota": "Índice ArqOn: 1 aporte de usuario (precio de referencia)",
+          "idCanonico": "luminaria_led_36_50w_de_sobreponer_pza"
+        },
+        {
+          "nombre": "Luminaria Spot LED 10-20W de Baño",
+          "codigo": "",
+          "tipoInsumo": "MATERIAL",
+          "precio": 290.0,
+          "unidad": "Pza",
+          "nota": "Índice ArqOn: 1 aporte de usuario (precio de referencia)",
+          "idCanonico": "luminaria_spot_led_10_20w_de_bano_pza"
+        },
+        {
+          "nombre": "Luminaria LED 10 - 15W de Colgar",
+          "codigo": "",
+          "tipoInsumo": "MATERIAL",
+          "precio": 210.0,
+          "unidad": "Pza",
+          "nota": "Índice ArqOn: 1 aporte de usuario (precio de referencia)",
+          "idCanonico": "luminaria_led_10_15w_de_colgar_pza"
+        },
+        {
+          "nombre": "Luminaria LED Decorativa Doble Haz de Exterior",
+          "codigo": "",
+          "tipoInsumo": "MATERIAL",
+          "precio": 120.0,
+          "unidad": "Pza",
+          "nota": "Índice ArqOn: 1 aporte de usuario (precio de referencia)",
+          "idCanonico": "luminaria_led_decorativa_doble_haz_de_exterior_pza"
+        },
+        {
+          "nombre": "Luminaria LED 3-7W de Empotrar",
+          "codigo": "",
+          "tipoInsumo": "MATERIAL",
+          "precio": 20.0,
+          "unidad": "Pza",
+          "nota": "Índice ArqOn: 1 aporte de usuario (precio de referencia)",
+          "idCanonico": "luminaria_led_3_7w_de_empotrar_pza"
+        },
+        {
+          "nombre": "Luminaria Estaca LED Verde Para Jardín",
+          "codigo": "",
+          "tipoInsumo": "MATERIAL",
+          "precio": 70.0,
+          "unidad": "Pza",
+          "nota": "Índice ArqOn: 1 aporte de usuario (precio de referencia)",
+          "idCanonico": "luminaria_estaca_led_verde_para_jardin_pza"
+        },
+        {
+          "nombre": "Luminaria Estaca LED RGB Para Jardín",
+          "codigo": "",
+          "tipoInsumo": "MATERIAL",
+          "precio": 80.0,
+          "unidad": "Pza",
+          "nota": "Índice ArqOn: 1 aporte de usuario (precio de referencia)",
+          "idCanonico": "luminaria_estaca_led_rgb_para_jardin_pza"
+        },
+        {
+          "nombre": "Luminaria Tortuga LED 9W",
+          "codigo": "",
+          "tipoInsumo": "MATERIAL",
+          "precio": 30.0,
+          "unidad": "Pza",
+          "nota": "Índice ArqOn: 1 aporte de usuario (precio de referencia)",
+          "idCanonico": "luminaria_tortuga_led_9w_pza"
+        },
+        {
+          "nombre": "Luminaria Tortuga LED 18W",
+          "codigo": "",
+          "tipoInsumo": "MATERIAL",
+          "precio": 40.0,
+          "unidad": "Pza",
+          "nota": "Índice ArqOn: 1 aporte de usuario (precio de referencia)",
+          "idCanonico": "luminaria_tortuga_led_18w_pza"
+        },
+        {
+          "nombre": "Luminaria Tortuga LED 24W",
+          "codigo": "",
+          "tipoInsumo": "MATERIAL",
+          "precio": 60.0,
+          "unidad": "Pza",
+          "nota": "Índice ArqOn: 1 aporte de usuario (precio de referencia)",
+          "idCanonico": "luminaria_tortuga_led_24w_pza"
+        },
+        {
+          "nombre": "Riel Para Cinta Led",
+          "codigo": "",
+          "tipoInsumo": "MATERIAL",
+          "precio": 30.0,
+          "unidad": "m",
+          "nota": "Índice ArqOn: 1 aporte de usuario (precio de referencia)",
+          "idCanonico": "riel_para_cinta_led_m"
+        },
+        {
+          "nombre": "Luminaria Panel LED 6 de Sobreponer",
+          "codigo": "",
+          "tipoInsumo": "MATERIAL",
+          "precio": 30.0,
+          "unidad": "Pza",
+          "nota": "Índice ArqOn: 1 aporte de usuario (precio de referencia)",
+          "idCanonico": "luminaria_panel_led_6_de_sobreponer_pza"
+        },
+        {
+          "nombre": "Luminaria Panel LED 12 de Sobreponer",
+          "codigo": "",
+          "tipoInsumo": "MATERIAL",
+          "precio": 45.0,
+          "unidad": "Pza",
+          "nota": "Índice ArqOn: 1 aporte de usuario (precio de referencia)",
+          "idCanonico": "luminaria_panel_led_12_de_sobreponer_pza"
+        },
+        {
+          "nombre": "Luminaria Panel LED 18W de Sobreponer",
+          "codigo": "",
+          "tipoInsumo": "MATERIAL",
+          "precio": 60.0,
+          "unidad": "Pza",
+          "nota": "Índice ArqOn: 1 aporte de usuario (precio de referencia)",
+          "idCanonico": "luminaria_panel_led_18w_de_sobreponer_pza"
+        },
+        {
+          "nombre": "Cinta LED 10W/m",
+          "codigo": "",
+          "tipoInsumo": "MATERIAL",
+          "precio": 20.0,
+          "unidad": "m",
+          "nota": "Índice ArqOn: 1 aporte de usuario (precio de referencia)",
+          "idCanonico": "cinta_led_10w_m_m"
+        },
+        {
+          "nombre": "Jabalina de Cobre 3/4\" x 2.4 m",
+          "codigo": "",
+          "tipoInsumo": "MATERIAL",
+          "precio": 240.0,
+          "unidad": "Pza",
+          "nota": "Índice ArqOn: 1 aporte de usuario (precio de referencia)",
+          "idCanonico": "jabalina_de_cobre_3_4_x_2_4_m_pza"
+        },
+        {
+          "nombre": "Ducto Flexible Corrugado 1/2\"",
+          "codigo": "",
+          "tipoInsumo": "MATERIAL",
+          "precio": 3.0,
+          "unidad": "m",
+          "nota": "Índice ArqOn: 1 aporte de usuario (precio de referencia)",
+          "idCanonico": "ducto_flexible_corrugado_1_2_m"
+        },
+        {
+          "nombre": "Ducto Flexible Corrugado 3/4\"",
+          "codigo": "",
+          "tipoInsumo": "MATERIAL",
+          "precio": 3.5,
+          "unidad": "Pza",
+          "nota": "Índice ArqOn: 1 aporte de usuario (precio de referencia)",
+          "idCanonico": "ducto_flexible_corrugado_3_4_pza"
+        },
+        {
+          "nombre": "Ducto Flexible Corrugado 1\"",
+          "codigo": "",
+          "tipoInsumo": "MATERIAL",
+          "precio": 5.5,
+          "unidad": "m",
+          "nota": "Índice ArqOn: 1 aporte de usuario (precio de referencia)",
+          "idCanonico": "ducto_flexible_corrugado_1_m"
+        },
+        {
+          "nombre": "Caja Plástica de Paso 20x20 cm",
+          "codigo": "",
+          "tipoInsumo": "MATERIAL",
+          "precio": 35.0,
+          "unidad": "Pza",
+          "nota": "Índice ArqOn: 1 aporte de usuario (precio de referencia)",
+          "idCanonico": "caja_plastica_de_paso_20x20_cm_pza"
+        },
+        {
+          "nombre": "Caja Plástica de Térmicos T24",
+          "codigo": "",
+          "tipoInsumo": "MATERIAL",
+          "precio": 330.0,
+          "unidad": "Pza",
+          "nota": "Índice ArqOn: 1 aporte de usuario (precio de referencia)",
+          "idCanonico": "caja_plastica_de_termicos_t24_pza"
+        },
+        {
+          "nombre": "Caja Plástica de Térmicos T18",
+          "codigo": "",
+          "tipoInsumo": "MATERIAL",
+          "precio": 210.0,
+          "unidad": "Pza",
+          "nota": "Índice ArqOn: 1 aporte de usuario (precio de referencia)",
+          "idCanonico": "caja_plastica_de_termicos_t18_pza"
+        },
+        {
+          "nombre": "Caja Plástica de Térmicos T12",
+          "codigo": "",
+          "tipoInsumo": "MATERIAL",
+          "precio": 148.0,
+          "unidad": "Pza",
+          "nota": "Índice ArqOn: 1 aporte de usuario (precio de referencia)",
+          "idCanonico": "caja_plastica_de_termicos_t12_pza"
+        },
+        {
+          "nombre": "Caja Plástica de Térmicos T8",
+          "codigo": "",
+          "tipoInsumo": "MATERIAL",
+          "precio": 94.0,
+          "unidad": "Pza",
+          "nota": "Índice ArqOn: 1 aporte de usuario (precio de referencia)",
+          "idCanonico": "caja_plastica_de_termicos_t8_pza"
+        },
+        {
+          "nombre": "Caja Metálica 0.4x0.3x0.2 m",
+          "codigo": "",
+          "tipoInsumo": "MATERIAL",
+          "precio": 370.0,
+          "unidad": "Pza",
+          "nota": "Índice ArqOn: 1 aporte de usuario (precio de referencia)",
+          "idCanonico": "caja_metalica_0_4x0_3x0_2_m_pza"
+        },
+        {
+          "nombre": "Cable Coaxial 100% Cu.",
+          "codigo": "",
+          "tipoInsumo": "MATERIAL",
+          "precio": 18.3,
+          "unidad": "m",
+          "nota": "Índice ArqOn: 1 aporte de usuario (precio de referencia)",
+          "idCanonico": "cable_coaxial_100_cu_m"
+        },
+        {
+          "nombre": "Cable Coaxial 80% Cu.",
+          "codigo": "",
+          "tipoInsumo": "MATERIAL",
+          "precio": 8.7,
+          "unidad": "m",
+          "nota": "Índice ArqOn: 1 aporte de usuario (precio de referencia)",
+          "idCanonico": "cable_coaxial_80_cu_m"
+        },
+        {
+          "nombre": "Cable Coaxial 30% Cu.",
+          "codigo": "",
+          "tipoInsumo": "MATERIAL",
+          "precio": 2.3,
+          "unidad": "m",
+          "nota": "Índice ArqOn: 1 aporte de usuario (precio de referencia)",
+          "idCanonico": "cable_coaxial_30_cu_m"
+        },
+        {
+          "nombre": "Cable Telefónico Interior 1 par (2x24 AWG)",
+          "codigo": "",
+          "tipoInsumo": "MATERIAL",
+          "precio": 2.5,
+          "unidad": "m",
+          "nota": "Índice ArqOn: 1 aporte de usuario (precio de referencia)",
+          "idCanonico": "cable_telefonico_interior_1_par_2x24_awg_m"
+        },
+        {
+          "nombre": "Cable de Cu. Desnudo 70.00 mm2",
+          "codigo": "",
+          "tipoInsumo": "MATERIAL",
+          "precio": 190.0,
+          "unidad": "m",
+          "nota": "Índice ArqOn: 1 aporte de usuario (precio de referencia)",
+          "idCanonico": "cable_de_cu_desnudo_70_00_mm2_m"
+        },
+        {
+          "nombre": "Cable de Cu. Desnudo 50.00 mm2",
+          "codigo": "",
+          "tipoInsumo": "MATERIAL",
+          "precio": 135.7,
+          "unidad": "m",
+          "nota": "Índice ArqOn: 1 aporte de usuario (precio de referencia)",
+          "idCanonico": "cable_de_cu_desnudo_50_00_mm2_m"
+        },
+        {
+          "nombre": "Cable de Cu. Desnudo 25.00 mm2",
+          "codigo": "",
+          "tipoInsumo": "MATERIAL",
+          "precio": 67.85,
+          "unidad": "m",
+          "nota": "Índice ArqOn: 1 aporte de usuario (precio de referencia)",
+          "idCanonico": "cable_de_cu_desnudo_25_00_mm2_m"
+        },
+        {
+          "nombre": "Cable de Cu. Desnudo 35.00 mm2",
+          "codigo": "",
+          "tipoInsumo": "MATERIAL",
+          "precio": 95.0,
+          "unidad": "m",
+          "nota": "Índice ArqOn: 1 aporte de usuario (precio de referencia)",
+          "idCanonico": "cable_de_cu_desnudo_35_00_mm2_m"
+        },
+        {
+          "nombre": "Interruptor Termomag. Monop. 1x10 Amp",
+          "codigo": "",
+          "tipoInsumo": "MATERIAL",
+          "precio": 40.0,
+          "unidad": "Pza",
+          "nota": "Índice ArqOn: 1 aporte de usuario (precio de referencia)",
+          "idCanonico": "interruptor_termomag_monop_1x10_amp_pza"
+        },
+        {
+          "nombre": "Interruptor Termomag. Monop. 1x16 Amp",
+          "codigo": "",
+          "tipoInsumo": "MATERIAL",
+          "precio": 40.0,
+          "unidad": "Pza",
+          "nota": "Índice ArqOn: 1 aporte de usuario (precio de referencia)",
+          "idCanonico": "interruptor_termomag_monop_1x16_amp_pza"
+        },
+        {
+          "nombre": "Interruptor Termomag. Monop. 1x20 Amp",
+          "codigo": "",
+          "tipoInsumo": "MATERIAL",
+          "precio": 40.0,
+          "unidad": "Pza",
+          "nota": "Índice ArqOn: 1 aporte de usuario (precio de referencia)",
+          "idCanonico": "interruptor_termomag_monop_1x20_amp_pza"
+        },
+        {
+          "nombre": "Interruptor Termomag. Monop. 1x25 Amp",
+          "codigo": "",
+          "tipoInsumo": "MATERIAL",
+          "precio": 40.0,
+          "unidad": "Pza",
+          "nota": "Índice ArqOn: 1 aporte de usuario (precio de referencia)",
+          "idCanonico": "interruptor_termomag_monop_1x25_amp_pza"
+        },
+        {
+          "nombre": "Interruptor Termomag. Monop. 1x32 Amp",
+          "codigo": "",
+          "tipoInsumo": "MATERIAL",
+          "precio": 40.0,
+          "unidad": "Pza",
+          "nota": "Índice ArqOn: 1 aporte de usuario (precio de referencia)",
+          "idCanonico": "interruptor_termomag_monop_1x32_amp_pza"
+        },
+        {
+          "nombre": "Interruptor Termomag. Monop. 1x50 Amp",
+          "codigo": "",
+          "tipoInsumo": "MATERIAL",
+          "precio": 40.0,
+          "unidad": "Pza",
+          "nota": "Índice ArqOn: 1 aporte de usuario (precio de referencia)",
+          "idCanonico": "interruptor_termomag_monop_1x50_amp_pza"
+        },
+        {
+          "nombre": "Interruptor Termomag. Monop. 1x63 Amp",
+          "codigo": "",
+          "tipoInsumo": "MATERIAL",
+          "precio": 40.0,
+          "unidad": "Pza",
+          "nota": "Índice ArqOn: 1 aporte de usuario (precio de referencia)",
+          "idCanonico": "interruptor_termomag_monop_1x63_amp_pza"
+        },
+        {
+          "nombre": "Interruptor Termomag. Trip. 3x10 Amp",
+          "codigo": "",
+          "tipoInsumo": "MATERIAL",
+          "precio": 120.0,
+          "unidad": "Pza",
+          "nota": "Índice ArqOn: 1 aporte de usuario (precio de referencia)",
+          "idCanonico": "interruptor_termomag_trip_3x10_amp_pza"
+        },
+        {
+          "nombre": "Interruptor Termomag. Trip. 3x16 Amp",
+          "codigo": "",
+          "tipoInsumo": "MATERIAL",
+          "precio": 120.0,
+          "unidad": "Pza",
+          "nota": "Índice ArqOn: 1 aporte de usuario (precio de referencia)",
+          "idCanonico": "interruptor_termomag_trip_3x16_amp_pza"
+        },
+        {
+          "nombre": "Interruptor Termomag. Trip. 3x20 Amp",
+          "codigo": "",
+          "tipoInsumo": "MATERIAL",
+          "precio": 120.0,
+          "unidad": "Pza",
+          "nota": "Índice ArqOn: 1 aporte de usuario (precio de referencia)",
+          "idCanonico": "interruptor_termomag_trip_3x20_amp_pza"
+        },
+        {
+          "nombre": "Interruptor Termomag. Trip. 3x25 Amp",
+          "codigo": "",
+          "tipoInsumo": "MATERIAL",
+          "precio": 120.0,
+          "unidad": "Pza",
+          "nota": "Índice ArqOn: 1 aporte de usuario (precio de referencia)",
+          "idCanonico": "interruptor_termomag_trip_3x25_amp_pza"
+        },
+        {
+          "nombre": "Interruptor Termomag. Trip. 3x32 Amp",
+          "codigo": "",
+          "tipoInsumo": "MATERIAL",
+          "precio": 120.0,
+          "unidad": "Pza",
+          "nota": "Índice ArqOn: 1 aporte de usuario (precio de referencia)",
+          "idCanonico": "interruptor_termomag_trip_3x32_amp_pza"
+        },
+        {
+          "nombre": "Interruptor Termomag. Trip. 3x40 Amp",
+          "codigo": "",
+          "tipoInsumo": "MATERIAL",
+          "precio": 120.0,
+          "unidad": "Pza",
+          "nota": "Índice ArqOn: 1 aporte de usuario (precio de referencia)",
+          "idCanonico": "interruptor_termomag_trip_3x40_amp_pza"
+        },
+        {
+          "nombre": "Interruptor Termomag. Trip. 3x50 Amp",
+          "codigo": "",
+          "tipoInsumo": "MATERIAL",
+          "precio": 120.0,
+          "unidad": "Pza",
+          "nota": "Índice ArqOn: 1 aporte de usuario (precio de referencia)",
+          "idCanonico": "interruptor_termomag_trip_3x50_amp_pza"
+        },
+        {
+          "nombre": "Cable de Cu. Aislado Felx. Monop. 1.5.00 mm2",
+          "codigo": "",
+          "tipoInsumo": "MATERIAL",
+          "precio": 3.9,
+          "unidad": "m",
+          "nota": "Índice ArqOn: 1 aporte de usuario (precio de referencia)",
+          "idCanonico": "cable_de_cu_aislado_felx_monop_1_5_00_mm2_m"
+        },
+        {
+          "nombre": "Cable de Cu. Aislado Felx. Monop. 2.5.00 mm2",
+          "codigo": "",
+          "tipoInsumo": "MATERIAL",
+          "precio": 6.3,
+          "unidad": "m",
+          "nota": "Índice ArqOn: 1 aporte de usuario (precio de referencia)",
+          "idCanonico": "cable_de_cu_aislado_felx_monop_2_5_00_mm2_m"
+        },
+        {
+          "nombre": "Cable de Cu. Aislado Felx. Monop. 4.00 mm2",
+          "codigo": "",
+          "tipoInsumo": "MATERIAL",
+          "precio": 8.9,
+          "unidad": "m",
+          "nota": "Índice ArqOn: 1 aporte de usuario (precio de referencia)",
+          "idCanonico": "cable_de_cu_aislado_felx_monop_4_00_mm2_m"
+        },
+        {
+          "nombre": "Cable de Cu. Aislado Flex. Monop. 6.00 mm2",
+          "codigo": "",
+          "tipoInsumo": "MATERIAL",
+          "precio": 14.7,
+          "unidad": "m",
+          "nota": "Índice ArqOn: 1 aporte de usuario (precio de referencia)",
+          "idCanonico": "cable_de_cu_aislado_flex_monop_6_00_mm2_m"
+        },
+        {
+          "nombre": "Cable de Cu. Aislado Felx. Monop. 16.00 mm2",
+          "codigo": "",
+          "tipoInsumo": "MATERIAL",
+          "precio": 38.0,
+          "unidad": "m",
+          "nota": "Índice ArqOn: 1 aporte de usuario (precio de referencia)",
+          "idCanonico": "cable_de_cu_aislado_felx_monop_16_00_mm2_m"
+        },
+        {
+          "nombre": "Pintura",
+          "codigo": "",
+          "tipoInsumo": "MATERIAL",
+          "precio": 50.0,
+          "unidad": "L",
+          "nota": "Índice ArqOn: 1 aporte de usuario (precio de referencia)",
+          "idCanonico": "pintura_l"
+        },
+        {
+          "nombre": "Accesorios sanitarios",
+          "codigo": "",
+          "tipoInsumo": "MATERIAL",
+          "precio": 230.0,
+          "unidad": "Juego",
+          "nota": "Índice ArqOn: 1 aporte de usuario (precio de referencia)",
+          "idCanonico": "accesorios_sanitarios_juego"
+        },
+        {
+          "nombre": "Pasadores",
+          "codigo": "",
+          "tipoInsumo": "MATERIAL",
+          "precio": 30.0,
+          "unidad": "Pza",
+          "nota": "Índice ArqOn: 1 aporte de usuario (precio de referencia)",
+          "idCanonico": "pasadores_pza"
+        },
+        {
+          "nombre": "Apoyabrazos (tapizado)",
+          "codigo": "",
+          "tipoInsumo": "MATERIAL",
+          "precio": 170.0,
+          "unidad": "Pza",
+          "nota": "Índice ArqOn: 1 aporte de usuario (precio de referencia)",
+          "idCanonico": "apoyabrazos_tapizado_pza"
+        },
+        {
+          "nombre": "Asiento y respaldo (acolchado vinílico)",
+          "codigo": "",
+          "tipoInsumo": "MATERIAL",
+          "precio": 177.0,
+          "unidad": "Pza",
+          "nota": "Índice ArqOn: 1 aporte de usuario (precio de referencia)",
+          "idCanonico": "asiento_y_respaldo_acolchado_vinilico_pza"
+        },
+        {
+          "nombre": "Ruedas con frenos",
+          "codigo": "",
+          "tipoInsumo": "MATERIAL",
+          "precio": 180.0,
+          "unidad": "Juego",
+          "nota": "Índice ArqOn: 1 aporte de usuario (precio de referencia)",
+          "idCanonico": "ruedas_con_frenos_juego"
+        },
+        {
+          "nombre": "Sistema hidráulico",
+          "codigo": "",
+          "tipoInsumo": "MATERIAL",
+          "precio": 330.0,
+          "unidad": "Pza",
+          "nota": "Índice ArqOn: 1 aporte de usuario (precio de referencia)",
+          "idCanonico": "sistema_hidraulico_pza"
+        },
+        {
+          "nombre": "Plancha metálica 3mm",
+          "codigo": "",
+          "tipoInsumo": "MATERIAL",
+          "precio": 237.5,
+          "unidad": "m2",
+          "nota": "Índice ArqOn: 1 aporte de usuario (precio de referencia)",
+          "idCanonico": "plancha_metalica_3mm_m2"
+        },
+        {
+          "nombre": "Tubo de acero galvanizado de 38x1,60mm",
+          "codigo": "",
+          "tipoInsumo": "MATERIAL",
+          "precio": 20.33,
+          "unidad": "m",
+          "nota": "Índice ArqOn: 1 aporte de usuario (precio de referencia)",
+          "idCanonico": "tubo_de_acero_galvanizado_de_38x1_60mm_m"
+        },
+        {
+          "nombre": "Tubo de acero galvanizado de 31x1,60mm",
+          "codigo": "",
+          "tipoInsumo": "MATERIAL",
+          "precio": 16.3,
+          "unidad": "m",
+          "nota": "Índice ArqOn: 1 aporte de usuario (precio de referencia)",
+          "idCanonico": "tubo_de_acero_galvanizado_de_31x1_60mm_m"
+        },
+        {
+          "nombre": "Tubo de acero galvanizado de 22x1,60mm",
+          "codigo": "",
+          "tipoInsumo": "MATERIAL",
+          "precio": 11.5,
+          "unidad": "m",
+          "nota": "Índice ArqOn: 1 aporte de usuario (precio de referencia)",
+          "idCanonico": "tubo_de_acero_galvanizado_de_22x1_60mm_m"
+        },
+        {
+          "nombre": "Perlitas de Tecnopor",
+          "codigo": "",
+          "tipoInsumo": "MATERIAL",
+          "precio": 60.0,
+          "unidad": "Kg",
+          "nota": "Índice ArqOn: 1 aporte de usuario (precio de referencia)",
+          "idCanonico": "perlitas_de_tecnopor_kg"
+        },
+        {
+          "nombre": "Casetón de Tecnopor 40x40x20 cm",
+          "codigo": "",
+          "tipoInsumo": "MATERIAL",
+          "precio": 12.0,
+          "unidad": "Pza",
+          "nota": "Índice ArqOn: 1 aporte de usuario (precio de referencia)",
+          "idCanonico": "caseton_de_tecnopor_40x40x20_cm_pza"
+        },
+        {
+          "nombre": "Volqueta 4 m3",
+          "codigo": "",
+          "tipoInsumo": "HERRAMIENTA",
+          "precio": 65.0,
+          "unidad": "m3",
+          "nota": "Índice ArqOn: 1 aporte de usuario (precio de referencia)",
+          "idCanonico": "volqueta_4_m3_m3"
+        },
+        {
+          "nombre": "Ayudante 2DA",
+          "codigo": "",
+          "tipoInsumo": "MANO_DE_OBRA",
+          "precio": 16.25,
+          "unidad": "Hr",
+          "nota": "Índice ArqOn: 1 aporte de usuario (precio de referencia)",
+          "idCanonico": "mo_ayudante_2da"
         }
       ],
       "nombreCorto": "Sucre",
@@ -65847,6 +67773,15 @@
           "nota": "Alta 2026-10-22 · aporte de usuario (Índice ArqOn) — aplicada a las 9 ciudades (ajustar por ciudad con aportes)",
           "idCanonico": "alquiler_de_puntal_metalico_dia",
           "categoria": "Herramientas"
+        },
+        {
+          "nombre": "Perfil Galvanizado Metálico Tipo C de 2\" - 6",
+          "codigo": "",
+          "tipoInsumo": "MATERIAL",
+          "precio": 52.0,
+          "unidad": "Pza",
+          "nota": "Índice ArqOn: 1 aporte de usuario (precio de referencia)",
+          "idCanonico": "perfil_galvanizado_metalico_tipo_c_de_2_6_pza"
         }
       ],
       "nombreCorto": "Tarija",
