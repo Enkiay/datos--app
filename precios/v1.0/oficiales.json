@@ -1,5 +1,5 @@
 {
-  "version": "v20261231-165132",
+  "version": "v20261231-165335",
   "fuente": "Aportes de proveedores y datos de mercado",
   "precios": [],
   "ciudades": [
@@ -9452,7 +9452,7 @@
           "idCanonico": "tecnico_de_proyectos_hr"
         },
         {
-          "nombre": "Tubería de acero con revestimiento epóxico Ø 1/2\"",
+          "nombre": "Tubería de acero epóxica Ø 1/2\"",
           "codigo": "",
           "tipoInsumo": "MATERIAL",
           "precio": 57.6,
@@ -9551,7 +9551,7 @@
           "idCanonico": "instalador_gasista_hr"
         },
         {
-          "nombre": "Tubería de acero con revestimiento epóxico Ø 3/4\"",
+          "nombre": "Tubería de acero epóxica Ø 3/4\"",
           "codigo": "",
           "tipoInsumo": "MATERIAL",
           "precio": 69.12,
@@ -10262,7 +10262,7 @@
           "idCanonico": "camioneta_hr"
         },
         {
-          "nombre": "Materiales importados para instalación de faenas",
+          "nombre": "Materiales importados para faenas",
           "codigo": "",
           "tipoInsumo": "MATERIAL",
           "precio": 59.85,
@@ -10271,7 +10271,7 @@
           "idCanonico": "materiales_importados_para_instalacion_de_faenas_glb"
         },
         {
-          "nombre": "Materiales nacionales para instalación de faenas",
+          "nombre": "Materiales nacionales para faenas",
           "codigo": "",
           "tipoInsumo": "MATERIAL",
           "precio": 40.05,
@@ -11144,7 +11144,7 @@
           "idCanonico": "sifon_plomo_pza"
         },
         {
-          "nombre": "Herramientas de limpieza: escoba, pala y bolsas",
+          "nombre": "Herramientas de limpieza",
           "codigo": "",
           "tipoInsumo": "MATERIAL",
           "precio": 100.0,
@@ -11243,7 +11243,7 @@
           "idCanonico": "vigueta_pret_h_10_m"
         },
         {
-          "nombre": "Complemento de poliestireno expandido 12x42x100",
+          "nombre": "Complemento de plastoformo 12x42x100",
           "codigo": "",
           "tipoInsumo": "MATERIAL",
           "precio": 6.0,
@@ -11774,7 +11774,7 @@
           "idCanonico": "estacas_madera_2_x2_x30cm_pza"
         },
         {
-          "nombre": "Materiales para replanteo y trazado de terreno",
+          "nombre": "Materiales para replanteo y trazado",
           "codigo": "",
           "tipoInsumo": "MATERIAL",
           "precio": 1407.9,
@@ -11846,12 +11846,12 @@
           "idCanonico": "contratuerca_de_5_8_pza"
         },
         {
-          "nombre": "Volanda",
+          "nombre": "Arandela redonda",
           "codigo": "",
           "tipoInsumo": "MATERIAL",
-          "precio": 1.0,
+          "precio": 5.1,
           "unidad": "Pza",
-          "nota": "BD unificada (PRESCOM): precio de referencia nacional",
+          "nota": "BD unificada (PRESCOM): precio de referencia nacional · precio corregido (ref. arandela 7/16\")",
           "idCanonico": "volandas_pza"
         },
         {
@@ -14087,7 +14087,7 @@
           "idCanonico": "baldosas_rejilla_0_64x0_51x0_09m_pza"
         },
         {
-          "nombre": "Colocado de tepe incluye preparacion del suelo",
+          "nombre": "Tepe con preparación del suelo",
           "codigo": "",
           "tipoInsumo": "MATERIAL",
           "precio": 35.0,
@@ -14915,7 +14915,7 @@
           "idCanonico": "clavos_vidrio_kg"
         },
         {
-          "nombre": "Puerta madera mara tablero 1 1/2\" con marco 2\"x6\"",
+          "nombre": "Puerta tablero de mara 1 1/2\" marco 2\"x6\"",
           "codigo": "",
           "tipoInsumo": "MATERIAL",
           "precio": 2114.85,
@@ -15968,7 +15968,7 @@
           "idCanonico": "ventana_aluminio_3_x_1_20_pza"
         },
         {
-          "nombre": "Perfiles y accesorios de aluminio para ventana",
+          "nombre": "Perfiles de aluminio para ventana",
           "codigo": "",
           "tipoInsumo": "MATERIAL",
           "precio": 19.35,
@@ -16364,7 +16364,7 @@
           "idCanonico": "valvula_retencion_check_1_pza"
         },
         {
-          "nombre": "Válvula FG de protección contra golpe de ariete",
+          "nombre": "Válvula FG contra golpe de ariete",
           "codigo": "",
           "tipoInsumo": "MATERIAL",
           "precio": 2500.0,
@@ -16661,7 +16661,7 @@
           "idCanonico": "camara_sifonada_pvc_6x_6_pza"
         },
         {
-          "nombre": "Carbon activado y material filtrante para camara septica",
+          "nombre": "Carbón activado para cámara séptica",
           "codigo": "",
           "tipoInsumo": "MATERIAL",
           "precio": 853.65,
@@ -19064,7 +19064,7 @@
           "idCanonico": "tuberia_pvc_8_e_40_e_c_m"
         },
         {
-          "nombre": "Tubería perforada Ø 4\" PVC E-40 espiga-campana",
+          "nombre": "Tubería PVC perforada E-40 Ø 4\"",
           "codigo": "",
           "tipoInsumo": "MATERIAL",
           "precio": 276.49,
@@ -19946,7 +19946,7 @@
           "idCanonico": "tubo_cem_24_perforado_m"
         },
         {
-          "nombre": "Tubo de ventilación PVC con sombrerete metálico",
+          "nombre": "Tubo de ventilación PVC con sombrerete",
           "codigo": "",
           "tipoInsumo": "MATERIAL",
           "precio": 250.0,
@@ -20189,7 +20189,7 @@
           "idCanonico": "politubo_de_1_comun_m"
         },
         {
-          "nombre": "Materiales para acometida electrica: cable, caja y medidor",
+          "nombre": "Materiales para acometida eléctrica",
           "codigo": "",
           "tipoInsumo": "MATERIAL",
           "precio": 895.35,
@@ -20198,7 +20198,7 @@
           "idCanonico": "materiales_para_acometida_electrica_cable_caja_y_medidor_glb"
         },
         {
-          "nombre": "Materiales importados para acometida eléctrica",
+          "nombre": "Materiales importados acometida eléctrica",
           "codigo": "",
           "tipoInsumo": "MATERIAL",
           "precio": 671.4,
@@ -20846,7 +20846,7 @@
           "idCanonico": "tee_fg_3_comun_pza"
         },
         {
-          "nombre": "Tramite y derecho de conexión eléctrica provisional",
+          "nombre": "Derecho de conexión eléctrica provisional",
           "codigo": "",
           "tipoInsumo": "MATERIAL",
           "precio": 2693.55,
@@ -21026,7 +21026,7 @@
           "idCanonico": "perno_coche_3_8x6_pza"
         },
         {
-          "nombre": "Volanda redonda 7/16\"",
+          "nombre": "Arandela redonda 7/16\"",
           "codigo": "",
           "tipoInsumo": "MATERIAL",
           "precio": 5.1,
@@ -21701,7 +21701,7 @@
           "idCanonico": "cable_multipar_30_pares_xpt_20_22awg_m"
         },
         {
-          "nombre": "Tablero de distribucion telefónico t-gt 20x30x12",
+          "nombre": "Tablero telefónico 20x30x12",
           "codigo": "",
           "tipoInsumo": "MATERIAL",
           "precio": 938.85,
@@ -21854,7 +21854,7 @@
           "idCanonico": "poste_4mx2_1_2_pza"
         },
         {
-          "nombre": "Equipo de encendido para lampara de vapor de mercurio 125 W",
+          "nombre": "Equipo de encendido vapor de mercurio 125 W",
           "codigo": "",
           "tipoInsumo": "MATERIAL",
           "precio": 250.0,
@@ -23546,7 +23546,7 @@
           "idCanonico": "cable_aluminio_ascr_n_2_awg_m"
         },
         {
-          "nombre": "Materiales para toma de fuerza: caja, tomacorriente y cable",
+          "nombre": "Materiales para toma de fuerza",
           "codigo": "",
           "tipoInsumo": "MATERIAL",
           "precio": 62.25,
@@ -24104,7 +24104,7 @@
           "idCanonico": "colchoneta_reno_pza"
         },
         {
-          "nombre": "Hipoclorador de carga constante 45 L de fibra de vidrio",
+          "nombre": "Hipoclorador de fibra de vidrio 45 L",
           "codigo": "",
           "tipoInsumo": "MATERIAL",
           "precio": 3.0,
@@ -24527,7 +24527,7 @@
           "idCanonico": "accesorios_camara_purga_lodos_glb"
         },
         {
-          "nombre": "Accesorios para camara rompe presión de aduccion",
+          "nombre": "Accesorios cámara rompe presión de aducción",
           "codigo": "",
           "tipoInsumo": "MATERIAL",
           "precio": 3000.0,
@@ -24572,7 +24572,7 @@
           "idCanonico": "accesorios_filtro_lento_glb"
         },
         {
-          "nombre": "Tapa metálica 30x35 cm con marco pl 2 mm reforzada",
+          "nombre": "Tapa metálica reforzada 30x35 cm con marco",
           "codigo": "",
           "tipoInsumo": "MATERIAL",
           "precio": 225.15,
@@ -24689,7 +24689,7 @@
           "idCanonico": "valvula_flotador_1_pza"
         },
         {
-          "nombre": "Tapa metálica 45x45 cm con marcos pl 2 mm reforzada",
+          "nombre": "Tapa metálica reforzada 45x45 cm con marco",
           "codigo": "",
           "tipoInsumo": "MATERIAL",
           "precio": 300.15,
@@ -26498,7 +26498,7 @@
           "idCanonico": "sifon_simple_para_lavaplatos_pza"
         },
         {
-          "nombre": "Bañera de hidromasaje de fibra de vidrio 1,60x0,95 m",
+          "nombre": "Bañera de hidromasaje 1,60x0,95 m",
           "codigo": "",
           "tipoInsumo": "MATERIAL",
           "precio": 6818.35,
@@ -26516,7 +26516,7 @@
           "idCanonico": "espejo_e_4_mm_m2"
         },
         {
-          "nombre": "Tina de hidromasaje circular Ø 2,30 m con equipo",
+          "nombre": "Tina de hidromasaje circular Ø 2,30 m",
           "codigo": "",
           "tipoInsumo": "MATERIAL",
           "precio": 9563.84,
@@ -26885,7 +26885,7 @@
           "idCanonico": "baranda_de_tubo_metalico_h_0_90_m_m"
         },
         {
-          "nombre": "Escalera caracol metálica con peldaños de madera h=2,60 m r=0,80 m",
+          "nombre": "Escalera caracol metálica h=2,60 m",
           "codigo": "",
           "tipoInsumo": "MATERIAL",
           "precio": 2501.31,
@@ -27065,7 +27065,7 @@
           "idCanonico": "madera_almendrillo_2x4_p2"
         },
         {
-          "nombre": "Placa de poliestireno expandido para cielo falso con perfiles",
+          "nombre": "Cielo falso de plastoformo con perfiles",
           "codigo": "",
           "tipoInsumo": "MATERIAL",
           "precio": 211.75,
@@ -27155,7 +27155,7 @@
           "idCanonico": "baston_galvanizado_3_4_pza"
         },
         {
-          "nombre": "Pilastra prefabricada de hormigon para medidor",
+          "nombre": "Pilastra de hormigón para medidor",
           "codigo": "",
           "tipoInsumo": "MATERIAL",
           "precio": 484.0,
@@ -27434,7 +27434,7 @@
           "idCanonico": "meson_de_granito_a_0_60_m_m"
         },
         {
-          "nombre": "Rejilla metálica para ropero de 50 cm de fondo",
+          "nombre": "Rejilla metálica para ropero 50 cm",
           "codigo": "",
           "tipoInsumo": "MATERIAL",
           "precio": 257.73,
@@ -37012,7 +37012,7 @@
           "idCanonico": "tecnico_de_proyectos_hr"
         },
         {
-          "nombre": "Tubería de acero con revestimiento epóxico Ø 1/2\"",
+          "nombre": "Tubería de acero epóxica Ø 1/2\"",
           "codigo": "",
           "tipoInsumo": "MATERIAL",
           "precio": 57.6,
@@ -37111,7 +37111,7 @@
           "idCanonico": "instalador_gasista_hr"
         },
         {
-          "nombre": "Tubería de acero con revestimiento epóxico Ø 3/4\"",
+          "nombre": "Tubería de acero epóxica Ø 3/4\"",
           "codigo": "",
           "tipoInsumo": "MATERIAL",
           "precio": 69.12,
@@ -37822,7 +37822,7 @@
           "idCanonico": "camioneta_hr"
         },
         {
-          "nombre": "Materiales importados para instalación de faenas",
+          "nombre": "Materiales importados para faenas",
           "codigo": "",
           "tipoInsumo": "MATERIAL",
           "precio": 59.85,
@@ -37831,7 +37831,7 @@
           "idCanonico": "materiales_importados_para_instalacion_de_faenas_glb"
         },
         {
-          "nombre": "Materiales nacionales para instalación de faenas",
+          "nombre": "Materiales nacionales para faenas",
           "codigo": "",
           "tipoInsumo": "MATERIAL",
           "precio": 40.05,
@@ -38704,7 +38704,7 @@
           "idCanonico": "sifon_plomo_pza"
         },
         {
-          "nombre": "Herramientas de limpieza: escoba, pala y bolsas",
+          "nombre": "Herramientas de limpieza",
           "codigo": "",
           "tipoInsumo": "MATERIAL",
           "precio": 100.0,
@@ -38803,7 +38803,7 @@
           "idCanonico": "vigueta_pret_h_10_m"
         },
         {
-          "nombre": "Complemento de poliestireno expandido 12x42x100",
+          "nombre": "Complemento de plastoformo 12x42x100",
           "codigo": "",
           "tipoInsumo": "MATERIAL",
           "precio": 6.0,
@@ -39334,7 +39334,7 @@
           "idCanonico": "estacas_madera_2_x2_x30cm_pza"
         },
         {
-          "nombre": "Materiales para replanteo y trazado de terreno",
+          "nombre": "Materiales para replanteo y trazado",
           "codigo": "",
           "tipoInsumo": "MATERIAL",
           "precio": 1407.9,
@@ -39406,12 +39406,12 @@
           "idCanonico": "contratuerca_de_5_8_pza"
         },
         {
-          "nombre": "Volanda",
+          "nombre": "Arandela redonda",
           "codigo": "",
           "tipoInsumo": "MATERIAL",
-          "precio": 1.0,
+          "precio": 5.1,
           "unidad": "Pza",
-          "nota": "BD unificada (PRESCOM): precio de referencia nacional",
+          "nota": "BD unificada (PRESCOM): precio de referencia nacional · precio corregido (ref. arandela 7/16\")",
           "idCanonico": "volandas_pza"
         },
         {
@@ -41647,7 +41647,7 @@
           "idCanonico": "baldosas_rejilla_0_64x0_51x0_09m_pza"
         },
         {
-          "nombre": "Colocado de tepe incluye preparacion del suelo",
+          "nombre": "Tepe con preparación del suelo",
           "codigo": "",
           "tipoInsumo": "MATERIAL",
           "precio": 35.0,
@@ -42475,7 +42475,7 @@
           "idCanonico": "clavos_vidrio_kg"
         },
         {
-          "nombre": "Puerta madera mara tablero 1 1/2\" con marco 2\"x6\"",
+          "nombre": "Puerta tablero de mara 1 1/2\" marco 2\"x6\"",
           "codigo": "",
           "tipoInsumo": "MATERIAL",
           "precio": 2114.85,
@@ -43528,7 +43528,7 @@
           "idCanonico": "ventana_aluminio_3_x_1_20_pza"
         },
         {
-          "nombre": "Perfiles y accesorios de aluminio para ventana",
+          "nombre": "Perfiles de aluminio para ventana",
           "codigo": "",
           "tipoInsumo": "MATERIAL",
           "precio": 19.35,
@@ -43924,7 +43924,7 @@
           "idCanonico": "valvula_retencion_check_1_pza"
         },
         {
-          "nombre": "Válvula FG de protección contra golpe de ariete",
+          "nombre": "Válvula FG contra golpe de ariete",
           "codigo": "",
           "tipoInsumo": "MATERIAL",
           "precio": 2500.0,
@@ -44221,7 +44221,7 @@
           "idCanonico": "camara_sifonada_pvc_6x_6_pza"
         },
         {
-          "nombre": "Carbon activado y material filtrante para camara septica",
+          "nombre": "Carbón activado para cámara séptica",
           "codigo": "",
           "tipoInsumo": "MATERIAL",
           "precio": 853.65,
@@ -46624,7 +46624,7 @@
           "idCanonico": "tuberia_pvc_8_e_40_e_c_m"
         },
         {
-          "nombre": "Tubería perforada Ø 4\" PVC E-40 espiga-campana",
+          "nombre": "Tubería PVC perforada E-40 Ø 4\"",
           "codigo": "",
           "tipoInsumo": "MATERIAL",
           "precio": 276.49,
@@ -47506,7 +47506,7 @@
           "idCanonico": "tubo_cem_24_perforado_m"
         },
         {
-          "nombre": "Tubo de ventilación PVC con sombrerete metálico",
+          "nombre": "Tubo de ventilación PVC con sombrerete",
           "codigo": "",
           "tipoInsumo": "MATERIAL",
           "precio": 250.0,
@@ -47749,7 +47749,7 @@
           "idCanonico": "politubo_de_1_comun_m"
         },
         {
-          "nombre": "Materiales para acometida electrica: cable, caja y medidor",
+          "nombre": "Materiales para acometida eléctrica",
           "codigo": "",
           "tipoInsumo": "MATERIAL",
           "precio": 895.35,
@@ -47758,7 +47758,7 @@
           "idCanonico": "materiales_para_acometida_electrica_cable_caja_y_medidor_glb"
         },
         {
-          "nombre": "Materiales importados para acometida eléctrica",
+          "nombre": "Materiales importados acometida eléctrica",
           "codigo": "",
           "tipoInsumo": "MATERIAL",
           "precio": 671.4,
@@ -48406,7 +48406,7 @@
           "idCanonico": "tee_fg_3_comun_pza"
         },
         {
-          "nombre": "Tramite y derecho de conexión eléctrica provisional",
+          "nombre": "Derecho de conexión eléctrica provisional",
           "codigo": "",
           "tipoInsumo": "MATERIAL",
           "precio": 2693.55,
@@ -48586,7 +48586,7 @@
           "idCanonico": "perno_coche_3_8x6_pza"
         },
         {
-          "nombre": "Volanda redonda 7/16\"",
+          "nombre": "Arandela redonda 7/16\"",
           "codigo": "",
           "tipoInsumo": "MATERIAL",
           "precio": 5.1,
@@ -49261,7 +49261,7 @@
           "idCanonico": "cable_multipar_30_pares_xpt_20_22awg_m"
         },
         {
-          "nombre": "Tablero de distribucion telefónico t-gt 20x30x12",
+          "nombre": "Tablero telefónico 20x30x12",
           "codigo": "",
           "tipoInsumo": "MATERIAL",
           "precio": 938.85,
@@ -49414,7 +49414,7 @@
           "idCanonico": "poste_4mx2_1_2_pza"
         },
         {
-          "nombre": "Equipo de encendido para lampara de vapor de mercurio 125 W",
+          "nombre": "Equipo de encendido vapor de mercurio 125 W",
           "codigo": "",
           "tipoInsumo": "MATERIAL",
           "precio": 250.0,
@@ -51106,7 +51106,7 @@
           "idCanonico": "cable_aluminio_ascr_n_2_awg_m"
         },
         {
-          "nombre": "Materiales para toma de fuerza: caja, tomacorriente y cable",
+          "nombre": "Materiales para toma de fuerza",
           "codigo": "",
           "tipoInsumo": "MATERIAL",
           "precio": 62.25,
@@ -51664,7 +51664,7 @@
           "idCanonico": "colchoneta_reno_pza"
         },
         {
-          "nombre": "Hipoclorador de carga constante 45 L de fibra de vidrio",
+          "nombre": "Hipoclorador de fibra de vidrio 45 L",
           "codigo": "",
           "tipoInsumo": "MATERIAL",
           "precio": 3.0,
@@ -52087,7 +52087,7 @@
           "idCanonico": "accesorios_camara_purga_lodos_glb"
         },
         {
-          "nombre": "Accesorios para camara rompe presión de aduccion",
+          "nombre": "Accesorios cámara rompe presión de aducción",
           "codigo": "",
           "tipoInsumo": "MATERIAL",
           "precio": 3000.0,
@@ -52132,7 +52132,7 @@
           "idCanonico": "accesorios_filtro_lento_glb"
         },
         {
-          "nombre": "Tapa metálica 30x35 cm con marco pl 2 mm reforzada",
+          "nombre": "Tapa metálica reforzada 30x35 cm con marco",
           "codigo": "",
           "tipoInsumo": "MATERIAL",
           "precio": 225.15,
@@ -52249,7 +52249,7 @@
           "idCanonico": "valvula_flotador_1_pza"
         },
         {
-          "nombre": "Tapa metálica 45x45 cm con marcos pl 2 mm reforzada",
+          "nombre": "Tapa metálica reforzada 45x45 cm con marco",
           "codigo": "",
           "tipoInsumo": "MATERIAL",
           "precio": 300.15,
@@ -54058,7 +54058,7 @@
           "idCanonico": "sifon_simple_para_lavaplatos_pza"
         },
         {
-          "nombre": "Bañera de hidromasaje de fibra de vidrio 1,60x0,95 m",
+          "nombre": "Bañera de hidromasaje 1,60x0,95 m",
           "codigo": "",
           "tipoInsumo": "MATERIAL",
           "precio": 6818.35,
@@ -54076,7 +54076,7 @@
           "idCanonico": "espejo_e_4_mm_m2"
         },
         {
-          "nombre": "Tina de hidromasaje circular Ø 2,30 m con equipo",
+          "nombre": "Tina de hidromasaje circular Ø 2,30 m",
           "codigo": "",
           "tipoInsumo": "MATERIAL",
           "precio": 9563.84,
@@ -54445,7 +54445,7 @@
           "idCanonico": "baranda_de_tubo_metalico_h_0_90_m_m"
         },
         {
-          "nombre": "Escalera caracol metálica con peldaños de madera h=2,60 m r=0,80 m",
+          "nombre": "Escalera caracol metálica h=2,60 m",
           "codigo": "",
           "tipoInsumo": "MATERIAL",
           "precio": 2501.31,
@@ -54625,7 +54625,7 @@
           "idCanonico": "madera_almendrillo_2x4_p2"
         },
         {
-          "nombre": "Placa de poliestireno expandido para cielo falso con perfiles",
+          "nombre": "Cielo falso de plastoformo con perfiles",
           "codigo": "",
           "tipoInsumo": "MATERIAL",
           "precio": 211.75,
@@ -54715,7 +54715,7 @@
           "idCanonico": "baston_galvanizado_3_4_pza"
         },
         {
-          "nombre": "Pilastra prefabricada de hormigon para medidor",
+          "nombre": "Pilastra de hormigón para medidor",
           "codigo": "",
           "tipoInsumo": "MATERIAL",
           "precio": 484.0,
@@ -54994,7 +54994,7 @@
           "idCanonico": "meson_de_granito_a_0_60_m_m"
         },
         {
-          "nombre": "Rejilla metálica para ropero de 50 cm de fondo",
+          "nombre": "Rejilla metálica para ropero 50 cm",
           "codigo": "",
           "tipoInsumo": "MATERIAL",
           "precio": 257.73,
@@ -64626,7 +64626,7 @@
           "idCanonico": "masa_acrilica_brillo_kg"
         },
         {
-          "nombre": "Andamio multidireccional doble altura + ventosas + grúa pluma chica",
+          "nombre": "Andamio multidireccional con grúa pluma",
           "codigo": "",
           "tipoInsumo": "HERRAMIENTA",
           "precio": 75.0,
@@ -64644,7 +64644,7 @@
           "idCanonico": "crucetas_2mm_bolsa_x_100u_bolsa"
         },
         {
-          "nombre": "Tablero melamina RH gris arcilla 18mm (plancha 2,40x1,20)",
+          "nombre": "Tablero melamina RH 18 mm 2,40x1,20",
           "codigo": "",
           "tipoInsumo": "MATERIAL",
           "precio": 195.0,
@@ -64671,7 +64671,7 @@
           "idCanonico": "tubo_colgador_oval_soportes_ml"
         },
         {
-          "nombre": "Riel doble aluminio superior + inferior gris arcilla 3m",
+          "nombre": "Riel doble de aluminio 3 m",
           "codigo": "",
           "tipoInsumo": "MATERIAL",
           "precio": 70.0,
@@ -64680,7 +64680,7 @@
           "idCanonico": "riel_doble_aluminio_superior_inferior_gris_arcilla_3m_ml"
         },
         {
-          "nombre": "Kit 4 carros + 2 frenos suaves para puerta corrediza (80kg)",
+          "nombre": "Kit de carros para puerta corrediza 80 kg",
           "codigo": "",
           "tipoInsumo": "MATERIAL",
           "precio": 90.0,
@@ -64761,7 +64761,7 @@
           "idCanonico": "bisagra_cangrejo_110_cierre_suave_niquelada_pza"
         },
         {
-          "nombre": "Tornillos Spax 3.5x16, 4x30, tarugos y tapa tornillo",
+          "nombre": "Tornillos, tarugos y tapa tornillo",
           "codigo": "",
           "tipoInsumo": "MATERIAL",
           "precio": 10.0,
@@ -64779,7 +64779,7 @@
           "idCanonico": "tirador_aluminio_lineal_128mm_gris_plomo_pza"
         },
         {
-          "nombre": "Corredera telescópica 50cm zincada - Par (45kg)",
+          "nombre": "Corredera telescópica zincada 50 cm",
           "codigo": "",
           "tipoInsumo": "MATERIAL",
           "precio": 28.0,
@@ -64788,7 +64788,7 @@
           "idCanonico": "corredera_telescopica_50cm_zincada_par_45kg_juego"
         },
         {
-          "nombre": "Tapacanto PVC 0,45x22mm gris arcilla pre-encolado",
+          "nombre": "Tapacanto PVC preencolado 0,45x22 mm",
           "codigo": "",
           "tipoInsumo": "MATERIAL",
           "precio": 3.5,
@@ -64797,7 +64797,7 @@
           "idCanonico": "tapacanto_pvc_0_45x22mm_gris_arcilla_pre_encolado_ml"
         },
         {
-          "nombre": "Tablero polímero gris arcilla 18mm (2,40x1,20)",
+          "nombre": "Tablero polímero 18 mm 2,40x1,20",
           "codigo": "",
           "tipoInsumo": "MATERIAL",
           "precio": 350.0,
@@ -64950,7 +64950,7 @@
           "idCanonico": "hidrolavadora_hr"
         },
         {
-          "nombre": "Clavos para Calamina de 3\" con cabeza de plomo",
+          "nombre": "Clavo para calamina 3\" cabeza de plomo",
           "codigo": "",
           "tipoInsumo": "MATERIAL",
           "precio": 17.0,
@@ -65373,7 +65373,7 @@
           "idCanonico": "tecnico_de_proyectos_hr"
         },
         {
-          "nombre": "Tubería de acero con revestimiento epóxico Ø 1/2\"",
+          "nombre": "Tubería de acero epóxica Ø 1/2\"",
           "codigo": "",
           "tipoInsumo": "MATERIAL",
           "precio": 57.6,
@@ -65472,7 +65472,7 @@
           "idCanonico": "instalador_gasista_hr"
         },
         {
-          "nombre": "Tubería de acero con revestimiento epóxico Ø 3/4\"",
+          "nombre": "Tubería de acero epóxica Ø 3/4\"",
           "codigo": "",
           "tipoInsumo": "MATERIAL",
           "precio": 69.12,
@@ -66183,7 +66183,7 @@
           "idCanonico": "camioneta_hr"
         },
         {
-          "nombre": "Materiales importados para instalación de faenas",
+          "nombre": "Materiales importados para faenas",
           "codigo": "",
           "tipoInsumo": "MATERIAL",
           "precio": 59.85,
@@ -66192,7 +66192,7 @@
           "idCanonico": "materiales_importados_para_instalacion_de_faenas_glb"
         },
         {
-          "nombre": "Materiales nacionales para instalación de faenas",
+          "nombre": "Materiales nacionales para faenas",
           "codigo": "",
           "tipoInsumo": "MATERIAL",
           "precio": 40.05,
@@ -67065,7 +67065,7 @@
           "idCanonico": "sifon_plomo_pza"
         },
         {
-          "nombre": "Herramientas de limpieza: escoba, pala y bolsas",
+          "nombre": "Herramientas de limpieza",
           "codigo": "",
           "tipoInsumo": "MATERIAL",
           "precio": 100.0,
@@ -67164,7 +67164,7 @@
           "idCanonico": "vigueta_pret_h_10_m"
         },
         {
-          "nombre": "Complemento de poliestireno expandido 12x42x100",
+          "nombre": "Complemento de plastoformo 12x42x100",
           "codigo": "",
           "tipoInsumo": "MATERIAL",
           "precio": 6.0,
@@ -67695,7 +67695,7 @@
           "idCanonico": "estacas_madera_2_x2_x30cm_pza"
         },
         {
-          "nombre": "Materiales para replanteo y trazado de terreno",
+          "nombre": "Materiales para replanteo y trazado",
           "codigo": "",
           "tipoInsumo": "MATERIAL",
           "precio": 1407.9,
@@ -67767,12 +67767,12 @@
           "idCanonico": "contratuerca_de_5_8_pza"
         },
         {
-          "nombre": "Volanda",
+          "nombre": "Arandela redonda",
           "codigo": "",
           "tipoInsumo": "MATERIAL",
-          "precio": 1.0,
+          "precio": 5.1,
           "unidad": "Pza",
-          "nota": "BD unificada (PRESCOM): precio de referencia nacional",
+          "nota": "BD unificada (PRESCOM): precio de referencia nacional · precio corregido (ref. arandela 7/16\")",
           "idCanonico": "volandas_pza"
         },
         {
@@ -70008,7 +70008,7 @@
           "idCanonico": "baldosas_rejilla_0_64x0_51x0_09m_pza"
         },
         {
-          "nombre": "Colocado de tepe incluye preparacion del suelo",
+          "nombre": "Tepe con preparación del suelo",
           "codigo": "",
           "tipoInsumo": "MATERIAL",
           "precio": 35.0,
@@ -70836,7 +70836,7 @@
           "idCanonico": "clavos_vidrio_kg"
         },
         {
-          "nombre": "Puerta madera mara tablero 1 1/2\" con marco 2\"x6\"",
+          "nombre": "Puerta tablero de mara 1 1/2\" marco 2\"x6\"",
           "codigo": "",
           "tipoInsumo": "MATERIAL",
           "precio": 2114.85,
@@ -71889,7 +71889,7 @@
           "idCanonico": "ventana_aluminio_3_x_1_20_pza"
         },
         {
-          "nombre": "Perfiles y accesorios de aluminio para ventana",
+          "nombre": "Perfiles de aluminio para ventana",
           "codigo": "",
           "tipoInsumo": "MATERIAL",
           "precio": 19.35,
@@ -72285,7 +72285,7 @@
           "idCanonico": "valvula_retencion_check_1_pza"
         },
         {
-          "nombre": "Válvula FG de protección contra golpe de ariete",
+          "nombre": "Válvula FG contra golpe de ariete",
           "codigo": "",
           "tipoInsumo": "MATERIAL",
           "precio": 2500.0,
@@ -72582,7 +72582,7 @@
           "idCanonico": "camara_sifonada_pvc_6x_6_pza"
         },
         {
-          "nombre": "Carbon activado y material filtrante para camara septica",
+          "nombre": "Carbón activado para cámara séptica",
           "codigo": "",
           "tipoInsumo": "MATERIAL",
           "precio": 853.65,
@@ -74985,7 +74985,7 @@
           "idCanonico": "tuberia_pvc_8_e_40_e_c_m"
         },
         {
-          "nombre": "Tubería perforada Ø 4\" PVC E-40 espiga-campana",
+          "nombre": "Tubería PVC perforada E-40 Ø 4\"",
           "codigo": "",
           "tipoInsumo": "MATERIAL",
           "precio": 276.49,
@@ -75867,7 +75867,7 @@
           "idCanonico": "tubo_cem_24_perforado_m"
         },
         {
-          "nombre": "Tubo de ventilación PVC con sombrerete metálico",
+          "nombre": "Tubo de ventilación PVC con sombrerete",
           "codigo": "",
           "tipoInsumo": "MATERIAL",
           "precio": 250.0,
@@ -76110,7 +76110,7 @@
           "idCanonico": "politubo_de_1_comun_m"
         },
         {
-          "nombre": "Materiales para acometida electrica: cable, caja y medidor",
+          "nombre": "Materiales para acometida eléctrica",
           "codigo": "",
           "tipoInsumo": "MATERIAL",
           "precio": 895.35,
@@ -76119,7 +76119,7 @@
           "idCanonico": "materiales_para_acometida_electrica_cable_caja_y_medidor_glb"
         },
         {
-          "nombre": "Materiales importados para acometida eléctrica",
+          "nombre": "Materiales importados acometida eléctrica",
           "codigo": "",
           "tipoInsumo": "MATERIAL",
           "precio": 671.4,
@@ -76767,7 +76767,7 @@
           "idCanonico": "tee_fg_3_comun_pza"
         },
         {
-          "nombre": "Tramite y derecho de conexión eléctrica provisional",
+          "nombre": "Derecho de conexión eléctrica provisional",
           "codigo": "",
           "tipoInsumo": "MATERIAL",
           "precio": 2693.55,
@@ -76947,7 +76947,7 @@
           "idCanonico": "perno_coche_3_8x6_pza"
         },
         {
-          "nombre": "Volanda redonda 7/16\"",
+          "nombre": "Arandela redonda 7/16\"",
           "codigo": "",
           "tipoInsumo": "MATERIAL",
           "precio": 5.1,
@@ -77622,7 +77622,7 @@
           "idCanonico": "cable_multipar_30_pares_xpt_20_22awg_m"
         },
         {
-          "nombre": "Tablero de distribucion telefónico t-gt 20x30x12",
+          "nombre": "Tablero telefónico 20x30x12",
           "codigo": "",
           "tipoInsumo": "MATERIAL",
           "precio": 938.85,
@@ -77775,7 +77775,7 @@
           "idCanonico": "poste_4mx2_1_2_pza"
         },
         {
-          "nombre": "Equipo de encendido para lampara de vapor de mercurio 125 W",
+          "nombre": "Equipo de encendido vapor de mercurio 125 W",
           "codigo": "",
           "tipoInsumo": "MATERIAL",
           "precio": 250.0,
@@ -79467,7 +79467,7 @@
           "idCanonico": "cable_aluminio_ascr_n_2_awg_m"
         },
         {
-          "nombre": "Materiales para toma de fuerza: caja, tomacorriente y cable",
+          "nombre": "Materiales para toma de fuerza",
           "codigo": "",
           "tipoInsumo": "MATERIAL",
           "precio": 62.25,
@@ -80025,7 +80025,7 @@
           "idCanonico": "colchoneta_reno_pza"
         },
         {
-          "nombre": "Hipoclorador de carga constante 45 L de fibra de vidrio",
+          "nombre": "Hipoclorador de fibra de vidrio 45 L",
           "codigo": "",
           "tipoInsumo": "MATERIAL",
           "precio": 3.0,
@@ -80448,7 +80448,7 @@
           "idCanonico": "accesorios_camara_purga_lodos_glb"
         },
         {
-          "nombre": "Accesorios para camara rompe presión de aduccion",
+          "nombre": "Accesorios cámara rompe presión de aducción",
           "codigo": "",
           "tipoInsumo": "MATERIAL",
           "precio": 3000.0,
@@ -80493,7 +80493,7 @@
           "idCanonico": "accesorios_filtro_lento_glb"
         },
         {
-          "nombre": "Tapa metálica 30x35 cm con marco pl 2 mm reforzada",
+          "nombre": "Tapa metálica reforzada 30x35 cm con marco",
           "codigo": "",
           "tipoInsumo": "MATERIAL",
           "precio": 225.15,
@@ -80610,7 +80610,7 @@
           "idCanonico": "valvula_flotador_1_pza"
         },
         {
-          "nombre": "Tapa metálica 45x45 cm con marcos pl 2 mm reforzada",
+          "nombre": "Tapa metálica reforzada 45x45 cm con marco",
           "codigo": "",
           "tipoInsumo": "MATERIAL",
           "precio": 300.15,
@@ -82419,7 +82419,7 @@
           "idCanonico": "sifon_simple_para_lavaplatos_pza"
         },
         {
-          "nombre": "Bañera de hidromasaje de fibra de vidrio 1,60x0,95 m",
+          "nombre": "Bañera de hidromasaje 1,60x0,95 m",
           "codigo": "",
           "tipoInsumo": "MATERIAL",
           "precio": 6818.35,
@@ -82437,7 +82437,7 @@
           "idCanonico": "espejo_e_4_mm_m2"
         },
         {
-          "nombre": "Tina de hidromasaje circular Ø 2,30 m con equipo",
+          "nombre": "Tina de hidromasaje circular Ø 2,30 m",
           "codigo": "",
           "tipoInsumo": "MATERIAL",
           "precio": 9563.84,
@@ -82806,7 +82806,7 @@
           "idCanonico": "baranda_de_tubo_metalico_h_0_90_m_m"
         },
         {
-          "nombre": "Escalera caracol metálica con peldaños de madera h=2,60 m r=0,80 m",
+          "nombre": "Escalera caracol metálica h=2,60 m",
           "codigo": "",
           "tipoInsumo": "MATERIAL",
           "precio": 2501.31,
@@ -82986,7 +82986,7 @@
           "idCanonico": "madera_almendrillo_2x4_p2"
         },
         {
-          "nombre": "Placa de poliestireno expandido para cielo falso con perfiles",
+          "nombre": "Cielo falso de plastoformo con perfiles",
           "codigo": "",
           "tipoInsumo": "MATERIAL",
           "precio": 211.75,
@@ -83076,7 +83076,7 @@
           "idCanonico": "baston_galvanizado_3_4_pza"
         },
         {
-          "nombre": "Pilastra prefabricada de hormigon para medidor",
+          "nombre": "Pilastra de hormigón para medidor",
           "codigo": "",
           "tipoInsumo": "MATERIAL",
           "precio": 484.0,
@@ -83355,7 +83355,7 @@
           "idCanonico": "meson_de_granito_a_0_60_m_m"
         },
         {
-          "nombre": "Rejilla metálica para ropero de 50 cm de fondo",
+          "nombre": "Rejilla metálica para ropero 50 cm",
           "codigo": "",
           "tipoInsumo": "MATERIAL",
           "precio": 257.73,
@@ -92978,7 +92978,7 @@
           "idCanonico": "tecnico_de_proyectos_hr"
         },
         {
-          "nombre": "Tubería de acero con revestimiento epóxico Ø 1/2\"",
+          "nombre": "Tubería de acero epóxica Ø 1/2\"",
           "codigo": "",
           "tipoInsumo": "MATERIAL",
           "precio": 57.6,
@@ -93077,7 +93077,7 @@
           "idCanonico": "instalador_gasista_hr"
         },
         {
-          "nombre": "Tubería de acero con revestimiento epóxico Ø 3/4\"",
+          "nombre": "Tubería de acero epóxica Ø 3/4\"",
           "codigo": "",
           "tipoInsumo": "MATERIAL",
           "precio": 69.12,
@@ -93788,7 +93788,7 @@
           "idCanonico": "camioneta_hr"
         },
         {
-          "nombre": "Materiales importados para instalación de faenas",
+          "nombre": "Materiales importados para faenas",
           "codigo": "",
           "tipoInsumo": "MATERIAL",
           "precio": 59.85,
@@ -93797,7 +93797,7 @@
           "idCanonico": "materiales_importados_para_instalacion_de_faenas_glb"
         },
         {
-          "nombre": "Materiales nacionales para instalación de faenas",
+          "nombre": "Materiales nacionales para faenas",
           "codigo": "",
           "tipoInsumo": "MATERIAL",
           "precio": 40.05,
@@ -94670,7 +94670,7 @@
           "idCanonico": "sifon_plomo_pza"
         },
         {
-          "nombre": "Herramientas de limpieza: escoba, pala y bolsas",
+          "nombre": "Herramientas de limpieza",
           "codigo": "",
           "tipoInsumo": "MATERIAL",
           "precio": 100.0,
@@ -94769,7 +94769,7 @@
           "idCanonico": "vigueta_pret_h_10_m"
         },
         {
-          "nombre": "Complemento de poliestireno expandido 12x42x100",
+          "nombre": "Complemento de plastoformo 12x42x100",
           "codigo": "",
           "tipoInsumo": "MATERIAL",
           "precio": 6.0,
@@ -95300,7 +95300,7 @@
           "idCanonico": "estacas_madera_2_x2_x30cm_pza"
         },
         {
-          "nombre": "Materiales para replanteo y trazado de terreno",
+          "nombre": "Materiales para replanteo y trazado",
           "codigo": "",
           "tipoInsumo": "MATERIAL",
           "precio": 1407.9,
@@ -95372,12 +95372,12 @@
           "idCanonico": "contratuerca_de_5_8_pza"
         },
         {
-          "nombre": "Volanda",
+          "nombre": "Arandela redonda",
           "codigo": "",
           "tipoInsumo": "MATERIAL",
-          "precio": 1.0,
+          "precio": 5.1,
           "unidad": "Pza",
-          "nota": "BD unificada (PRESCOM): precio de referencia nacional",
+          "nota": "BD unificada (PRESCOM): precio de referencia nacional · precio corregido (ref. arandela 7/16\")",
           "idCanonico": "volandas_pza"
         },
         {
@@ -97613,7 +97613,7 @@
           "idCanonico": "baldosas_rejilla_0_64x0_51x0_09m_pza"
         },
         {
-          "nombre": "Colocado de tepe incluye preparacion del suelo",
+          "nombre": "Tepe con preparación del suelo",
           "codigo": "",
           "tipoInsumo": "MATERIAL",
           "precio": 35.0,
@@ -98441,7 +98441,7 @@
           "idCanonico": "clavos_vidrio_kg"
         },
         {
-          "nombre": "Puerta madera mara tablero 1 1/2\" con marco 2\"x6\"",
+          "nombre": "Puerta tablero de mara 1 1/2\" marco 2\"x6\"",
           "codigo": "",
           "tipoInsumo": "MATERIAL",
           "precio": 2114.85,
@@ -99494,7 +99494,7 @@
           "idCanonico": "ventana_aluminio_3_x_1_20_pza"
         },
         {
-          "nombre": "Perfiles y accesorios de aluminio para ventana",
+          "nombre": "Perfiles de aluminio para ventana",
           "codigo": "",
           "tipoInsumo": "MATERIAL",
           "precio": 19.35,
@@ -99890,7 +99890,7 @@
           "idCanonico": "valvula_retencion_check_1_pza"
         },
         {
-          "nombre": "Válvula FG de protección contra golpe de ariete",
+          "nombre": "Válvula FG contra golpe de ariete",
           "codigo": "",
           "tipoInsumo": "MATERIAL",
           "precio": 2500.0,
@@ -100187,7 +100187,7 @@
           "idCanonico": "camara_sifonada_pvc_6x_6_pza"
         },
         {
-          "nombre": "Carbon activado y material filtrante para camara septica",
+          "nombre": "Carbón activado para cámara séptica",
           "codigo": "",
           "tipoInsumo": "MATERIAL",
           "precio": 853.65,
@@ -102590,7 +102590,7 @@
           "idCanonico": "tuberia_pvc_8_e_40_e_c_m"
         },
         {
-          "nombre": "Tubería perforada Ø 4\" PVC E-40 espiga-campana",
+          "nombre": "Tubería PVC perforada E-40 Ø 4\"",
           "codigo": "",
           "tipoInsumo": "MATERIAL",
           "precio": 276.49,
@@ -103472,7 +103472,7 @@
           "idCanonico": "tubo_cem_24_perforado_m"
         },
         {
-          "nombre": "Tubo de ventilación PVC con sombrerete metálico",
+          "nombre": "Tubo de ventilación PVC con sombrerete",
           "codigo": "",
           "tipoInsumo": "MATERIAL",
           "precio": 250.0,
@@ -103715,7 +103715,7 @@
           "idCanonico": "politubo_de_1_comun_m"
         },
         {
-          "nombre": "Materiales para acometida electrica: cable, caja y medidor",
+          "nombre": "Materiales para acometida eléctrica",
           "codigo": "",
           "tipoInsumo": "MATERIAL",
           "precio": 895.35,
@@ -103724,7 +103724,7 @@
           "idCanonico": "materiales_para_acometida_electrica_cable_caja_y_medidor_glb"
         },
         {
-          "nombre": "Materiales importados para acometida eléctrica",
+          "nombre": "Materiales importados acometida eléctrica",
           "codigo": "",
           "tipoInsumo": "MATERIAL",
           "precio": 671.4,
@@ -104372,7 +104372,7 @@
           "idCanonico": "tee_fg_3_comun_pza"
         },
         {
-          "nombre": "Tramite y derecho de conexión eléctrica provisional",
+          "nombre": "Derecho de conexión eléctrica provisional",
           "codigo": "",
           "tipoInsumo": "MATERIAL",
           "precio": 2693.55,
@@ -104552,7 +104552,7 @@
           "idCanonico": "perno_coche_3_8x6_pza"
         },
         {
-          "nombre": "Volanda redonda 7/16\"",
+          "nombre": "Arandela redonda 7/16\"",
           "codigo": "",
           "tipoInsumo": "MATERIAL",
           "precio": 5.1,
@@ -105227,7 +105227,7 @@
           "idCanonico": "cable_multipar_30_pares_xpt_20_22awg_m"
         },
         {
-          "nombre": "Tablero de distribucion telefónico t-gt 20x30x12",
+          "nombre": "Tablero telefónico 20x30x12",
           "codigo": "",
           "tipoInsumo": "MATERIAL",
           "precio": 938.85,
@@ -105380,7 +105380,7 @@
           "idCanonico": "poste_4mx2_1_2_pza"
         },
         {
-          "nombre": "Equipo de encendido para lampara de vapor de mercurio 125 W",
+          "nombre": "Equipo de encendido vapor de mercurio 125 W",
           "codigo": "",
           "tipoInsumo": "MATERIAL",
           "precio": 250.0,
@@ -107072,7 +107072,7 @@
           "idCanonico": "cable_aluminio_ascr_n_2_awg_m"
         },
         {
-          "nombre": "Materiales para toma de fuerza: caja, tomacorriente y cable",
+          "nombre": "Materiales para toma de fuerza",
           "codigo": "",
           "tipoInsumo": "MATERIAL",
           "precio": 62.25,
@@ -107630,7 +107630,7 @@
           "idCanonico": "colchoneta_reno_pza"
         },
         {
-          "nombre": "Hipoclorador de carga constante 45 L de fibra de vidrio",
+          "nombre": "Hipoclorador de fibra de vidrio 45 L",
           "codigo": "",
           "tipoInsumo": "MATERIAL",
           "precio": 3.0,
@@ -108053,7 +108053,7 @@
           "idCanonico": "accesorios_camara_purga_lodos_glb"
         },
         {
-          "nombre": "Accesorios para camara rompe presión de aduccion",
+          "nombre": "Accesorios cámara rompe presión de aducción",
           "codigo": "",
           "tipoInsumo": "MATERIAL",
           "precio": 3000.0,
@@ -108098,7 +108098,7 @@
           "idCanonico": "accesorios_filtro_lento_glb"
         },
         {
-          "nombre": "Tapa metálica 30x35 cm con marco pl 2 mm reforzada",
+          "nombre": "Tapa metálica reforzada 30x35 cm con marco",
           "codigo": "",
           "tipoInsumo": "MATERIAL",
           "precio": 225.15,
@@ -108215,7 +108215,7 @@
           "idCanonico": "valvula_flotador_1_pza"
         },
         {
-          "nombre": "Tapa metálica 45x45 cm con marcos pl 2 mm reforzada",
+          "nombre": "Tapa metálica reforzada 45x45 cm con marco",
           "codigo": "",
           "tipoInsumo": "MATERIAL",
           "precio": 300.15,
@@ -110024,7 +110024,7 @@
           "idCanonico": "sifon_simple_para_lavaplatos_pza"
         },
         {
-          "nombre": "Bañera de hidromasaje de fibra de vidrio 1,60x0,95 m",
+          "nombre": "Bañera de hidromasaje 1,60x0,95 m",
           "codigo": "",
           "tipoInsumo": "MATERIAL",
           "precio": 6818.35,
@@ -110042,7 +110042,7 @@
           "idCanonico": "espejo_e_4_mm_m2"
         },
         {
-          "nombre": "Tina de hidromasaje circular Ø 2,30 m con equipo",
+          "nombre": "Tina de hidromasaje circular Ø 2,30 m",
           "codigo": "",
           "tipoInsumo": "MATERIAL",
           "precio": 9563.84,
@@ -110411,7 +110411,7 @@
           "idCanonico": "baranda_de_tubo_metalico_h_0_90_m_m"
         },
         {
-          "nombre": "Escalera caracol metálica con peldaños de madera h=2,60 m r=0,80 m",
+          "nombre": "Escalera caracol metálica h=2,60 m",
           "codigo": "",
           "tipoInsumo": "MATERIAL",
           "precio": 2501.31,
@@ -110591,7 +110591,7 @@
           "idCanonico": "madera_almendrillo_2x4_p2"
         },
         {
-          "nombre": "Placa de poliestireno expandido para cielo falso con perfiles",
+          "nombre": "Cielo falso de plastoformo con perfiles",
           "codigo": "",
           "tipoInsumo": "MATERIAL",
           "precio": 211.75,
@@ -110681,7 +110681,7 @@
           "idCanonico": "baston_galvanizado_3_4_pza"
         },
         {
-          "nombre": "Pilastra prefabricada de hormigon para medidor",
+          "nombre": "Pilastra de hormigón para medidor",
           "codigo": "",
           "tipoInsumo": "MATERIAL",
           "precio": 484.0,
@@ -110960,7 +110960,7 @@
           "idCanonico": "meson_de_granito_a_0_60_m_m"
         },
         {
-          "nombre": "Rejilla metálica para ropero de 50 cm de fondo",
+          "nombre": "Rejilla metálica para ropero 50 cm",
           "codigo": "",
           "tipoInsumo": "MATERIAL",
           "precio": 257.73,
@@ -120556,7 +120556,7 @@
           "idCanonico": "tecnico_de_proyectos_hr"
         },
         {
-          "nombre": "Tubería de acero con revestimiento epóxico Ø 1/2\"",
+          "nombre": "Tubería de acero epóxica Ø 1/2\"",
           "codigo": "",
           "tipoInsumo": "MATERIAL",
           "precio": 57.6,
@@ -120655,7 +120655,7 @@
           "idCanonico": "instalador_gasista_hr"
         },
         {
-          "nombre": "Tubería de acero con revestimiento epóxico Ø 3/4\"",
+          "nombre": "Tubería de acero epóxica Ø 3/4\"",
           "codigo": "",
           "tipoInsumo": "MATERIAL",
           "precio": 69.12,
@@ -121366,7 +121366,7 @@
           "idCanonico": "camioneta_hr"
         },
         {
-          "nombre": "Materiales importados para instalación de faenas",
+          "nombre": "Materiales importados para faenas",
           "codigo": "",
           "tipoInsumo": "MATERIAL",
           "precio": 59.85,
@@ -121375,7 +121375,7 @@
           "idCanonico": "materiales_importados_para_instalacion_de_faenas_glb"
         },
         {
-          "nombre": "Materiales nacionales para instalación de faenas",
+          "nombre": "Materiales nacionales para faenas",
           "codigo": "",
           "tipoInsumo": "MATERIAL",
           "precio": 40.05,
@@ -122248,7 +122248,7 @@
           "idCanonico": "sifon_plomo_pza"
         },
         {
-          "nombre": "Herramientas de limpieza: escoba, pala y bolsas",
+          "nombre": "Herramientas de limpieza",
           "codigo": "",
           "tipoInsumo": "MATERIAL",
           "precio": 100.0,
@@ -122347,7 +122347,7 @@
           "idCanonico": "vigueta_pret_h_10_m"
         },
         {
-          "nombre": "Complemento de poliestireno expandido 12x42x100",
+          "nombre": "Complemento de plastoformo 12x42x100",
           "codigo": "",
           "tipoInsumo": "MATERIAL",
           "precio": 6.0,
@@ -122878,7 +122878,7 @@
           "idCanonico": "estacas_madera_2_x2_x30cm_pza"
         },
         {
-          "nombre": "Materiales para replanteo y trazado de terreno",
+          "nombre": "Materiales para replanteo y trazado",
           "codigo": "",
           "tipoInsumo": "MATERIAL",
           "precio": 1407.9,
@@ -122950,12 +122950,12 @@
           "idCanonico": "contratuerca_de_5_8_pza"
         },
         {
-          "nombre": "Volanda",
+          "nombre": "Arandela redonda",
           "codigo": "",
           "tipoInsumo": "MATERIAL",
-          "precio": 1.0,
+          "precio": 5.1,
           "unidad": "Pza",
-          "nota": "BD unificada (PRESCOM): precio de referencia nacional",
+          "nota": "BD unificada (PRESCOM): precio de referencia nacional · precio corregido (ref. arandela 7/16\")",
           "idCanonico": "volandas_pza"
         },
         {
@@ -125191,7 +125191,7 @@
           "idCanonico": "baldosas_rejilla_0_64x0_51x0_09m_pza"
         },
         {
-          "nombre": "Colocado de tepe incluye preparacion del suelo",
+          "nombre": "Tepe con preparación del suelo",
           "codigo": "",
           "tipoInsumo": "MATERIAL",
           "precio": 35.0,
@@ -126019,7 +126019,7 @@
           "idCanonico": "clavos_vidrio_kg"
         },
         {
-          "nombre": "Puerta madera mara tablero 1 1/2\" con marco 2\"x6\"",
+          "nombre": "Puerta tablero de mara 1 1/2\" marco 2\"x6\"",
           "codigo": "",
           "tipoInsumo": "MATERIAL",
           "precio": 2114.85,
@@ -127072,7 +127072,7 @@
           "idCanonico": "ventana_aluminio_3_x_1_20_pza"
         },
         {
-          "nombre": "Perfiles y accesorios de aluminio para ventana",
+          "nombre": "Perfiles de aluminio para ventana",
           "codigo": "",
           "tipoInsumo": "MATERIAL",
           "precio": 19.35,
@@ -127468,7 +127468,7 @@
           "idCanonico": "valvula_retencion_check_1_pza"
         },
         {
-          "nombre": "Válvula FG de protección contra golpe de ariete",
+          "nombre": "Válvula FG contra golpe de ariete",
           "codigo": "",
           "tipoInsumo": "MATERIAL",
           "precio": 2500.0,
@@ -127765,7 +127765,7 @@
           "idCanonico": "camara_sifonada_pvc_6x_6_pza"
         },
         {
-          "nombre": "Carbon activado y material filtrante para camara septica",
+          "nombre": "Carbón activado para cámara séptica",
           "codigo": "",
           "tipoInsumo": "MATERIAL",
           "precio": 853.65,
@@ -130168,7 +130168,7 @@
           "idCanonico": "tuberia_pvc_8_e_40_e_c_m"
         },
         {
-          "nombre": "Tubería perforada Ø 4\" PVC E-40 espiga-campana",
+          "nombre": "Tubería PVC perforada E-40 Ø 4\"",
           "codigo": "",
           "tipoInsumo": "MATERIAL",
           "precio": 276.49,
@@ -131050,7 +131050,7 @@
           "idCanonico": "tubo_cem_24_perforado_m"
         },
         {
-          "nombre": "Tubo de ventilación PVC con sombrerete metálico",
+          "nombre": "Tubo de ventilación PVC con sombrerete",
           "codigo": "",
           "tipoInsumo": "MATERIAL",
           "precio": 250.0,
@@ -131293,7 +131293,7 @@
           "idCanonico": "politubo_de_1_comun_m"
         },
         {
-          "nombre": "Materiales para acometida electrica: cable, caja y medidor",
+          "nombre": "Materiales para acometida eléctrica",
           "codigo": "",
           "tipoInsumo": "MATERIAL",
           "precio": 895.35,
@@ -131302,7 +131302,7 @@
           "idCanonico": "materiales_para_acometida_electrica_cable_caja_y_medidor_glb"
         },
         {
-          "nombre": "Materiales importados para acometida eléctrica",
+          "nombre": "Materiales importados acometida eléctrica",
           "codigo": "",
           "tipoInsumo": "MATERIAL",
           "precio": 671.4,
@@ -131950,7 +131950,7 @@
           "idCanonico": "tee_fg_3_comun_pza"
         },
         {
-          "nombre": "Tramite y derecho de conexión eléctrica provisional",
+          "nombre": "Derecho de conexión eléctrica provisional",
           "codigo": "",
           "tipoInsumo": "MATERIAL",
           "precio": 2693.55,
@@ -132130,7 +132130,7 @@
           "idCanonico": "perno_coche_3_8x6_pza"
         },
         {
-          "nombre": "Volanda redonda 7/16\"",
+          "nombre": "Arandela redonda 7/16\"",
           "codigo": "",
           "tipoInsumo": "MATERIAL",
           "precio": 5.1,
@@ -132805,7 +132805,7 @@
           "idCanonico": "cable_multipar_30_pares_xpt_20_22awg_m"
         },
         {
-          "nombre": "Tablero de distribucion telefónico t-gt 20x30x12",
+          "nombre": "Tablero telefónico 20x30x12",
           "codigo": "",
           "tipoInsumo": "MATERIAL",
           "precio": 938.85,
@@ -132958,7 +132958,7 @@
           "idCanonico": "poste_4mx2_1_2_pza"
         },
         {
-          "nombre": "Equipo de encendido para lampara de vapor de mercurio 125 W",
+          "nombre": "Equipo de encendido vapor de mercurio 125 W",
           "codigo": "",
           "tipoInsumo": "MATERIAL",
           "precio": 250.0,
@@ -134650,7 +134650,7 @@
           "idCanonico": "cable_aluminio_ascr_n_2_awg_m"
         },
         {
-          "nombre": "Materiales para toma de fuerza: caja, tomacorriente y cable",
+          "nombre": "Materiales para toma de fuerza",
           "codigo": "",
           "tipoInsumo": "MATERIAL",
           "precio": 62.25,
@@ -135208,7 +135208,7 @@
           "idCanonico": "colchoneta_reno_pza"
         },
         {
-          "nombre": "Hipoclorador de carga constante 45 L de fibra de vidrio",
+          "nombre": "Hipoclorador de fibra de vidrio 45 L",
           "codigo": "",
           "tipoInsumo": "MATERIAL",
           "precio": 3.0,
@@ -135631,7 +135631,7 @@
           "idCanonico": "accesorios_camara_purga_lodos_glb"
         },
         {
-          "nombre": "Accesorios para camara rompe presión de aduccion",
+          "nombre": "Accesorios cámara rompe presión de aducción",
           "codigo": "",
           "tipoInsumo": "MATERIAL",
           "precio": 3000.0,
@@ -135676,7 +135676,7 @@
           "idCanonico": "accesorios_filtro_lento_glb"
         },
         {
-          "nombre": "Tapa metálica 30x35 cm con marco pl 2 mm reforzada",
+          "nombre": "Tapa metálica reforzada 30x35 cm con marco",
           "codigo": "",
           "tipoInsumo": "MATERIAL",
           "precio": 225.15,
@@ -135793,7 +135793,7 @@
           "idCanonico": "valvula_flotador_1_pza"
         },
         {
-          "nombre": "Tapa metálica 45x45 cm con marcos pl 2 mm reforzada",
+          "nombre": "Tapa metálica reforzada 45x45 cm con marco",
           "codigo": "",
           "tipoInsumo": "MATERIAL",
           "precio": 300.15,
@@ -137602,7 +137602,7 @@
           "idCanonico": "sifon_simple_para_lavaplatos_pza"
         },
         {
-          "nombre": "Bañera de hidromasaje de fibra de vidrio 1,60x0,95 m",
+          "nombre": "Bañera de hidromasaje 1,60x0,95 m",
           "codigo": "",
           "tipoInsumo": "MATERIAL",
           "precio": 6818.35,
@@ -137620,7 +137620,7 @@
           "idCanonico": "espejo_e_4_mm_m2"
         },
         {
-          "nombre": "Tina de hidromasaje circular Ø 2,30 m con equipo",
+          "nombre": "Tina de hidromasaje circular Ø 2,30 m",
           "codigo": "",
           "tipoInsumo": "MATERIAL",
           "precio": 9563.84,
@@ -137989,7 +137989,7 @@
           "idCanonico": "baranda_de_tubo_metalico_h_0_90_m_m"
         },
         {
-          "nombre": "Escalera caracol metálica con peldaños de madera h=2,60 m r=0,80 m",
+          "nombre": "Escalera caracol metálica h=2,60 m",
           "codigo": "",
           "tipoInsumo": "MATERIAL",
           "precio": 2501.31,
@@ -138169,7 +138169,7 @@
           "idCanonico": "madera_almendrillo_2x4_p2"
         },
         {
-          "nombre": "Placa de poliestireno expandido para cielo falso con perfiles",
+          "nombre": "Cielo falso de plastoformo con perfiles",
           "codigo": "",
           "tipoInsumo": "MATERIAL",
           "precio": 211.75,
@@ -138259,7 +138259,7 @@
           "idCanonico": "baston_galvanizado_3_4_pza"
         },
         {
-          "nombre": "Pilastra prefabricada de hormigon para medidor",
+          "nombre": "Pilastra de hormigón para medidor",
           "codigo": "",
           "tipoInsumo": "MATERIAL",
           "precio": 484.0,
@@ -138538,7 +138538,7 @@
           "idCanonico": "meson_de_granito_a_0_60_m_m"
         },
         {
-          "nombre": "Rejilla metálica para ropero de 50 cm de fondo",
+          "nombre": "Rejilla metálica para ropero 50 cm",
           "codigo": "",
           "tipoInsumo": "MATERIAL",
           "precio": 257.73,
@@ -148224,7 +148224,7 @@
           "idCanonico": "lavamanos_de_loza_sobreponer_empotrar_pza"
         },
         {
-          "nombre": "Lavaplatos metálico 2 fosas 1 fregadero con accesorios",
+          "nombre": "Lavaplatos metálico 2 fosas con escurridor",
           "codigo": "",
           "tipoInsumo": "MATERIAL",
           "precio": 2000.0,
@@ -148269,7 +148269,7 @@
           "idCanonico": "griferia_para_lavamanos_pza"
         },
         {
-          "nombre": "Inodoro de tanque bajo loza + asiento + herraje",
+          "nombre": "Inodoro tanque bajo con asiento y herraje",
           "codigo": "",
           "tipoInsumo": "MATERIAL",
           "precio": 1800.0,
@@ -148305,7 +148305,7 @@
           "idCanonico": "video_portero_ip_ojo_de_pez_juego"
         },
         {
-          "nombre": "Disco duro interno para video gravador digital 1TB",
+          "nombre": "Disco duro para grabador de video 1 TB",
           "codigo": "",
           "tipoInsumo": "MATERIAL",
           "precio": 825.0,
@@ -148539,7 +148539,7 @@
           "idCanonico": "luminaria_led_10_15w_de_colgar_pza"
         },
         {
-          "nombre": "Luminaria LED decorativa doble haz de exterior",
+          "nombre": "Luminaria LED decorativa de exterior",
           "codigo": "",
           "tipoInsumo": "MATERIAL",
           "precio": 120.0,
@@ -149124,7 +149124,7 @@
           "idCanonico": "tecnico_de_proyectos_hr"
         },
         {
-          "nombre": "Tubería de acero con revestimiento epóxico Ø 1/2\"",
+          "nombre": "Tubería de acero epóxica Ø 1/2\"",
           "codigo": "",
           "tipoInsumo": "MATERIAL",
           "precio": 57.6,
@@ -149223,7 +149223,7 @@
           "idCanonico": "instalador_gasista_hr"
         },
         {
-          "nombre": "Tubería de acero con revestimiento epóxico Ø 3/4\"",
+          "nombre": "Tubería de acero epóxica Ø 3/4\"",
           "codigo": "",
           "tipoInsumo": "MATERIAL",
           "precio": 69.12,
@@ -149934,7 +149934,7 @@
           "idCanonico": "camioneta_hr"
         },
         {
-          "nombre": "Materiales importados para instalación de faenas",
+          "nombre": "Materiales importados para faenas",
           "codigo": "",
           "tipoInsumo": "MATERIAL",
           "precio": 59.85,
@@ -149943,7 +149943,7 @@
           "idCanonico": "materiales_importados_para_instalacion_de_faenas_glb"
         },
         {
-          "nombre": "Materiales nacionales para instalación de faenas",
+          "nombre": "Materiales nacionales para faenas",
           "codigo": "",
           "tipoInsumo": "MATERIAL",
           "precio": 40.05,
@@ -150816,7 +150816,7 @@
           "idCanonico": "sifon_plomo_pza"
         },
         {
-          "nombre": "Herramientas de limpieza: escoba, pala y bolsas",
+          "nombre": "Herramientas de limpieza",
           "codigo": "",
           "tipoInsumo": "MATERIAL",
           "precio": 100.0,
@@ -150915,7 +150915,7 @@
           "idCanonico": "vigueta_pret_h_10_m"
         },
         {
-          "nombre": "Complemento de poliestireno expandido 12x42x100",
+          "nombre": "Complemento de plastoformo 12x42x100",
           "codigo": "",
           "tipoInsumo": "MATERIAL",
           "precio": 6.0,
@@ -151446,7 +151446,7 @@
           "idCanonico": "estacas_madera_2_x2_x30cm_pza"
         },
         {
-          "nombre": "Materiales para replanteo y trazado de terreno",
+          "nombre": "Materiales para replanteo y trazado",
           "codigo": "",
           "tipoInsumo": "MATERIAL",
           "precio": 1407.9,
@@ -151518,12 +151518,12 @@
           "idCanonico": "contratuerca_de_5_8_pza"
         },
         {
-          "nombre": "Volanda",
+          "nombre": "Arandela redonda",
           "codigo": "",
           "tipoInsumo": "MATERIAL",
-          "precio": 1.0,
+          "precio": 5.1,
           "unidad": "Pza",
-          "nota": "BD unificada (PRESCOM): precio de referencia nacional",
+          "nota": "BD unificada (PRESCOM): precio de referencia nacional · precio corregido (ref. arandela 7/16\")",
           "idCanonico": "volandas_pza"
         },
         {
@@ -153759,7 +153759,7 @@
           "idCanonico": "baldosas_rejilla_0_64x0_51x0_09m_pza"
         },
         {
-          "nombre": "Colocado de tepe incluye preparacion del suelo",
+          "nombre": "Tepe con preparación del suelo",
           "codigo": "",
           "tipoInsumo": "MATERIAL",
           "precio": 35.0,
@@ -154587,7 +154587,7 @@
           "idCanonico": "clavos_vidrio_kg"
         },
         {
-          "nombre": "Puerta madera mara tablero 1 1/2\" con marco 2\"x6\"",
+          "nombre": "Puerta tablero de mara 1 1/2\" marco 2\"x6\"",
           "codigo": "",
           "tipoInsumo": "MATERIAL",
           "precio": 2114.85,
@@ -155640,7 +155640,7 @@
           "idCanonico": "ventana_aluminio_3_x_1_20_pza"
         },
         {
-          "nombre": "Perfiles y accesorios de aluminio para ventana",
+          "nombre": "Perfiles de aluminio para ventana",
           "codigo": "",
           "tipoInsumo": "MATERIAL",
           "precio": 19.35,
@@ -156036,7 +156036,7 @@
           "idCanonico": "valvula_retencion_check_1_pza"
         },
         {
-          "nombre": "Válvula FG de protección contra golpe de ariete",
+          "nombre": "Válvula FG contra golpe de ariete",
           "codigo": "",
           "tipoInsumo": "MATERIAL",
           "precio": 2500.0,
@@ -156333,7 +156333,7 @@
           "idCanonico": "camara_sifonada_pvc_6x_6_pza"
         },
         {
-          "nombre": "Carbon activado y material filtrante para camara septica",
+          "nombre": "Carbón activado para cámara séptica",
           "codigo": "",
           "tipoInsumo": "MATERIAL",
           "precio": 853.65,
@@ -158736,7 +158736,7 @@
           "idCanonico": "tuberia_pvc_8_e_40_e_c_m"
         },
         {
-          "nombre": "Tubería perforada Ø 4\" PVC E-40 espiga-campana",
+          "nombre": "Tubería PVC perforada E-40 Ø 4\"",
           "codigo": "",
           "tipoInsumo": "MATERIAL",
           "precio": 276.49,
@@ -159618,7 +159618,7 @@
           "idCanonico": "tubo_cem_24_perforado_m"
         },
         {
-          "nombre": "Tubo de ventilación PVC con sombrerete metálico",
+          "nombre": "Tubo de ventilación PVC con sombrerete",
           "codigo": "",
           "tipoInsumo": "MATERIAL",
           "precio": 250.0,
@@ -159861,7 +159861,7 @@
           "idCanonico": "politubo_de_1_comun_m"
         },
         {
-          "nombre": "Materiales para acometida electrica: cable, caja y medidor",
+          "nombre": "Materiales para acometida eléctrica",
           "codigo": "",
           "tipoInsumo": "MATERIAL",
           "precio": 895.35,
@@ -159870,7 +159870,7 @@
           "idCanonico": "materiales_para_acometida_electrica_cable_caja_y_medidor_glb"
         },
         {
-          "nombre": "Materiales importados para acometida eléctrica",
+          "nombre": "Materiales importados acometida eléctrica",
           "codigo": "",
           "tipoInsumo": "MATERIAL",
           "precio": 671.4,
@@ -160518,7 +160518,7 @@
           "idCanonico": "tee_fg_3_comun_pza"
         },
         {
-          "nombre": "Tramite y derecho de conexión eléctrica provisional",
+          "nombre": "Derecho de conexión eléctrica provisional",
           "codigo": "",
           "tipoInsumo": "MATERIAL",
           "precio": 2693.55,
@@ -160698,7 +160698,7 @@
           "idCanonico": "perno_coche_3_8x6_pza"
         },
         {
-          "nombre": "Volanda redonda 7/16\"",
+          "nombre": "Arandela redonda 7/16\"",
           "codigo": "",
           "tipoInsumo": "MATERIAL",
           "precio": 5.1,
@@ -161373,7 +161373,7 @@
           "idCanonico": "cable_multipar_30_pares_xpt_20_22awg_m"
         },
         {
-          "nombre": "Tablero de distribucion telefónico t-gt 20x30x12",
+          "nombre": "Tablero telefónico 20x30x12",
           "codigo": "",
           "tipoInsumo": "MATERIAL",
           "precio": 938.85,
@@ -161526,7 +161526,7 @@
           "idCanonico": "poste_4mx2_1_2_pza"
         },
         {
-          "nombre": "Equipo de encendido para lampara de vapor de mercurio 125 W",
+          "nombre": "Equipo de encendido vapor de mercurio 125 W",
           "codigo": "",
           "tipoInsumo": "MATERIAL",
           "precio": 250.0,
@@ -163218,7 +163218,7 @@
           "idCanonico": "cable_aluminio_ascr_n_2_awg_m"
         },
         {
-          "nombre": "Materiales para toma de fuerza: caja, tomacorriente y cable",
+          "nombre": "Materiales para toma de fuerza",
           "codigo": "",
           "tipoInsumo": "MATERIAL",
           "precio": 62.25,
@@ -163776,7 +163776,7 @@
           "idCanonico": "colchoneta_reno_pza"
         },
         {
-          "nombre": "Hipoclorador de carga constante 45 L de fibra de vidrio",
+          "nombre": "Hipoclorador de fibra de vidrio 45 L",
           "codigo": "",
           "tipoInsumo": "MATERIAL",
           "precio": 3.0,
@@ -164199,7 +164199,7 @@
           "idCanonico": "accesorios_camara_purga_lodos_glb"
         },
         {
-          "nombre": "Accesorios para camara rompe presión de aduccion",
+          "nombre": "Accesorios cámara rompe presión de aducción",
           "codigo": "",
           "tipoInsumo": "MATERIAL",
           "precio": 3000.0,
@@ -164244,7 +164244,7 @@
           "idCanonico": "accesorios_filtro_lento_glb"
         },
         {
-          "nombre": "Tapa metálica 30x35 cm con marco pl 2 mm reforzada",
+          "nombre": "Tapa metálica reforzada 30x35 cm con marco",
           "codigo": "",
           "tipoInsumo": "MATERIAL",
           "precio": 225.15,
@@ -164361,7 +164361,7 @@
           "idCanonico": "valvula_flotador_1_pza"
         },
         {
-          "nombre": "Tapa metálica 45x45 cm con marcos pl 2 mm reforzada",
+          "nombre": "Tapa metálica reforzada 45x45 cm con marco",
           "codigo": "",
           "tipoInsumo": "MATERIAL",
           "precio": 300.15,
@@ -166170,7 +166170,7 @@
           "idCanonico": "sifon_simple_para_lavaplatos_pza"
         },
         {
-          "nombre": "Bañera de hidromasaje de fibra de vidrio 1,60x0,95 m",
+          "nombre": "Bañera de hidromasaje 1,60x0,95 m",
           "codigo": "",
           "tipoInsumo": "MATERIAL",
           "precio": 6818.35,
@@ -166188,7 +166188,7 @@
           "idCanonico": "espejo_e_4_mm_m2"
         },
         {
-          "nombre": "Tina de hidromasaje circular Ø 2,30 m con equipo",
+          "nombre": "Tina de hidromasaje circular Ø 2,30 m",
           "codigo": "",
           "tipoInsumo": "MATERIAL",
           "precio": 9563.84,
@@ -166557,7 +166557,7 @@
           "idCanonico": "baranda_de_tubo_metalico_h_0_90_m_m"
         },
         {
-          "nombre": "Escalera caracol metálica con peldaños de madera h=2,60 m r=0,80 m",
+          "nombre": "Escalera caracol metálica h=2,60 m",
           "codigo": "",
           "tipoInsumo": "MATERIAL",
           "precio": 2501.31,
@@ -166737,7 +166737,7 @@
           "idCanonico": "madera_almendrillo_2x4_p2"
         },
         {
-          "nombre": "Placa de poliestireno expandido para cielo falso con perfiles",
+          "nombre": "Cielo falso de plastoformo con perfiles",
           "codigo": "",
           "tipoInsumo": "MATERIAL",
           "precio": 211.75,
@@ -166827,7 +166827,7 @@
           "idCanonico": "baston_galvanizado_3_4_pza"
         },
         {
-          "nombre": "Pilastra prefabricada de hormigon para medidor",
+          "nombre": "Pilastra de hormigón para medidor",
           "codigo": "",
           "tipoInsumo": "MATERIAL",
           "precio": 484.0,
@@ -167106,7 +167106,7 @@
           "idCanonico": "meson_de_granito_a_0_60_m_m"
         },
         {
-          "nombre": "Rejilla metálica para ropero de 50 cm de fondo",
+          "nombre": "Rejilla metálica para ropero 50 cm",
           "codigo": "",
           "tipoInsumo": "MATERIAL",
           "precio": 257.73,
@@ -176693,7 +176693,7 @@
           "idCanonico": "tecnico_de_proyectos_hr"
         },
         {
-          "nombre": "Tubería de acero con revestimiento epóxico Ø 1/2\"",
+          "nombre": "Tubería de acero epóxica Ø 1/2\"",
           "codigo": "",
           "tipoInsumo": "MATERIAL",
           "precio": 57.6,
@@ -176792,7 +176792,7 @@
           "idCanonico": "instalador_gasista_hr"
         },
         {
-          "nombre": "Tubería de acero con revestimiento epóxico Ø 3/4\"",
+          "nombre": "Tubería de acero epóxica Ø 3/4\"",
           "codigo": "",
           "tipoInsumo": "MATERIAL",
           "precio": 69.12,
@@ -177503,7 +177503,7 @@
           "idCanonico": "camioneta_hr"
         },
         {
-          "nombre": "Materiales importados para instalación de faenas",
+          "nombre": "Materiales importados para faenas",
           "codigo": "",
           "tipoInsumo": "MATERIAL",
           "precio": 59.85,
@@ -177512,7 +177512,7 @@
           "idCanonico": "materiales_importados_para_instalacion_de_faenas_glb"
         },
         {
-          "nombre": "Materiales nacionales para instalación de faenas",
+          "nombre": "Materiales nacionales para faenas",
           "codigo": "",
           "tipoInsumo": "MATERIAL",
           "precio": 40.05,
@@ -178385,7 +178385,7 @@
           "idCanonico": "sifon_plomo_pza"
         },
         {
-          "nombre": "Herramientas de limpieza: escoba, pala y bolsas",
+          "nombre": "Herramientas de limpieza",
           "codigo": "",
           "tipoInsumo": "MATERIAL",
           "precio": 100.0,
@@ -178484,7 +178484,7 @@
           "idCanonico": "vigueta_pret_h_10_m"
         },
         {
-          "nombre": "Complemento de poliestireno expandido 12x42x100",
+          "nombre": "Complemento de plastoformo 12x42x100",
           "codigo": "",
           "tipoInsumo": "MATERIAL",
           "precio": 6.0,
@@ -179015,7 +179015,7 @@
           "idCanonico": "estacas_madera_2_x2_x30cm_pza"
         },
         {
-          "nombre": "Materiales para replanteo y trazado de terreno",
+          "nombre": "Materiales para replanteo y trazado",
           "codigo": "",
           "tipoInsumo": "MATERIAL",
           "precio": 1407.9,
@@ -179087,12 +179087,12 @@
           "idCanonico": "contratuerca_de_5_8_pza"
         },
         {
-          "nombre": "Volanda",
+          "nombre": "Arandela redonda",
           "codigo": "",
           "tipoInsumo": "MATERIAL",
-          "precio": 1.0,
+          "precio": 5.1,
           "unidad": "Pza",
-          "nota": "BD unificada (PRESCOM): precio de referencia nacional",
+          "nota": "BD unificada (PRESCOM): precio de referencia nacional · precio corregido (ref. arandela 7/16\")",
           "idCanonico": "volandas_pza"
         },
         {
@@ -181328,7 +181328,7 @@
           "idCanonico": "baldosas_rejilla_0_64x0_51x0_09m_pza"
         },
         {
-          "nombre": "Colocado de tepe incluye preparacion del suelo",
+          "nombre": "Tepe con preparación del suelo",
           "codigo": "",
           "tipoInsumo": "MATERIAL",
           "precio": 35.0,
@@ -182156,7 +182156,7 @@
           "idCanonico": "clavos_vidrio_kg"
         },
         {
-          "nombre": "Puerta madera mara tablero 1 1/2\" con marco 2\"x6\"",
+          "nombre": "Puerta tablero de mara 1 1/2\" marco 2\"x6\"",
           "codigo": "",
           "tipoInsumo": "MATERIAL",
           "precio": 2114.85,
@@ -183209,7 +183209,7 @@
           "idCanonico": "ventana_aluminio_3_x_1_20_pza"
         },
         {
-          "nombre": "Perfiles y accesorios de aluminio para ventana",
+          "nombre": "Perfiles de aluminio para ventana",
           "codigo": "",
           "tipoInsumo": "MATERIAL",
           "precio": 19.35,
@@ -183605,7 +183605,7 @@
           "idCanonico": "valvula_retencion_check_1_pza"
         },
         {
-          "nombre": "Válvula FG de protección contra golpe de ariete",
+          "nombre": "Válvula FG contra golpe de ariete",
           "codigo": "",
           "tipoInsumo": "MATERIAL",
           "precio": 2500.0,
@@ -183902,7 +183902,7 @@
           "idCanonico": "camara_sifonada_pvc_6x_6_pza"
         },
         {
-          "nombre": "Carbon activado y material filtrante para camara septica",
+          "nombre": "Carbón activado para cámara séptica",
           "codigo": "",
           "tipoInsumo": "MATERIAL",
           "precio": 853.65,
@@ -186305,7 +186305,7 @@
           "idCanonico": "tuberia_pvc_8_e_40_e_c_m"
         },
         {
-          "nombre": "Tubería perforada Ø 4\" PVC E-40 espiga-campana",
+          "nombre": "Tubería PVC perforada E-40 Ø 4\"",
           "codigo": "",
           "tipoInsumo": "MATERIAL",
           "precio": 276.49,
@@ -187187,7 +187187,7 @@
           "idCanonico": "tubo_cem_24_perforado_m"
         },
         {
-          "nombre": "Tubo de ventilación PVC con sombrerete metálico",
+          "nombre": "Tubo de ventilación PVC con sombrerete",
           "codigo": "",
           "tipoInsumo": "MATERIAL",
           "precio": 250.0,
@@ -187430,7 +187430,7 @@
           "idCanonico": "politubo_de_1_comun_m"
         },
         {
-          "nombre": "Materiales para acometida electrica: cable, caja y medidor",
+          "nombre": "Materiales para acometida eléctrica",
           "codigo": "",
           "tipoInsumo": "MATERIAL",
           "precio": 895.35,
@@ -187439,7 +187439,7 @@
           "idCanonico": "materiales_para_acometida_electrica_cable_caja_y_medidor_glb"
         },
         {
-          "nombre": "Materiales importados para acometida eléctrica",
+          "nombre": "Materiales importados acometida eléctrica",
           "codigo": "",
           "tipoInsumo": "MATERIAL",
           "precio": 671.4,
@@ -188087,7 +188087,7 @@
           "idCanonico": "tee_fg_3_comun_pza"
         },
         {
-          "nombre": "Tramite y derecho de conexión eléctrica provisional",
+          "nombre": "Derecho de conexión eléctrica provisional",
           "codigo": "",
           "tipoInsumo": "MATERIAL",
           "precio": 2693.55,
@@ -188267,7 +188267,7 @@
           "idCanonico": "perno_coche_3_8x6_pza"
         },
         {
-          "nombre": "Volanda redonda 7/16\"",
+          "nombre": "Arandela redonda 7/16\"",
           "codigo": "",
           "tipoInsumo": "MATERIAL",
           "precio": 5.1,
@@ -188942,7 +188942,7 @@
           "idCanonico": "cable_multipar_30_pares_xpt_20_22awg_m"
         },
         {
-          "nombre": "Tablero de distribucion telefónico t-gt 20x30x12",
+          "nombre": "Tablero telefónico 20x30x12",
           "codigo": "",
           "tipoInsumo": "MATERIAL",
           "precio": 938.85,
@@ -189095,7 +189095,7 @@
           "idCanonico": "poste_4mx2_1_2_pza"
         },
         {
-          "nombre": "Equipo de encendido para lampara de vapor de mercurio 125 W",
+          "nombre": "Equipo de encendido vapor de mercurio 125 W",
           "codigo": "",
           "tipoInsumo": "MATERIAL",
           "precio": 250.0,
@@ -190787,7 +190787,7 @@
           "idCanonico": "cable_aluminio_ascr_n_2_awg_m"
         },
         {
-          "nombre": "Materiales para toma de fuerza: caja, tomacorriente y cable",
+          "nombre": "Materiales para toma de fuerza",
           "codigo": "",
           "tipoInsumo": "MATERIAL",
           "precio": 62.25,
@@ -191345,7 +191345,7 @@
           "idCanonico": "colchoneta_reno_pza"
         },
         {
-          "nombre": "Hipoclorador de carga constante 45 L de fibra de vidrio",
+          "nombre": "Hipoclorador de fibra de vidrio 45 L",
           "codigo": "",
           "tipoInsumo": "MATERIAL",
           "precio": 3.0,
@@ -191768,7 +191768,7 @@
           "idCanonico": "accesorios_camara_purga_lodos_glb"
         },
         {
-          "nombre": "Accesorios para camara rompe presión de aduccion",
+          "nombre": "Accesorios cámara rompe presión de aducción",
           "codigo": "",
           "tipoInsumo": "MATERIAL",
           "precio": 3000.0,
@@ -191813,7 +191813,7 @@
           "idCanonico": "accesorios_filtro_lento_glb"
         },
         {
-          "nombre": "Tapa metálica 30x35 cm con marco pl 2 mm reforzada",
+          "nombre": "Tapa metálica reforzada 30x35 cm con marco",
           "codigo": "",
           "tipoInsumo": "MATERIAL",
           "precio": 225.15,
@@ -191930,7 +191930,7 @@
           "idCanonico": "valvula_flotador_1_pza"
         },
         {
-          "nombre": "Tapa metálica 45x45 cm con marcos pl 2 mm reforzada",
+          "nombre": "Tapa metálica reforzada 45x45 cm con marco",
           "codigo": "",
           "tipoInsumo": "MATERIAL",
           "precio": 300.15,
@@ -193739,7 +193739,7 @@
           "idCanonico": "sifon_simple_para_lavaplatos_pza"
         },
         {
-          "nombre": "Bañera de hidromasaje de fibra de vidrio 1,60x0,95 m",
+          "nombre": "Bañera de hidromasaje 1,60x0,95 m",
           "codigo": "",
           "tipoInsumo": "MATERIAL",
           "precio": 6818.35,
@@ -193757,7 +193757,7 @@
           "idCanonico": "espejo_e_4_mm_m2"
         },
         {
-          "nombre": "Tina de hidromasaje circular Ø 2,30 m con equipo",
+          "nombre": "Tina de hidromasaje circular Ø 2,30 m",
           "codigo": "",
           "tipoInsumo": "MATERIAL",
           "precio": 9563.84,
@@ -194126,7 +194126,7 @@
           "idCanonico": "baranda_de_tubo_metalico_h_0_90_m_m"
         },
         {
-          "nombre": "Escalera caracol metálica con peldaños de madera h=2,60 m r=0,80 m",
+          "nombre": "Escalera caracol metálica h=2,60 m",
           "codigo": "",
           "tipoInsumo": "MATERIAL",
           "precio": 2501.31,
@@ -194306,7 +194306,7 @@
           "idCanonico": "madera_almendrillo_2x4_p2"
         },
         {
-          "nombre": "Placa de poliestireno expandido para cielo falso con perfiles",
+          "nombre": "Cielo falso de plastoformo con perfiles",
           "codigo": "",
           "tipoInsumo": "MATERIAL",
           "precio": 211.75,
@@ -194396,7 +194396,7 @@
           "idCanonico": "baston_galvanizado_3_4_pza"
         },
         {
-          "nombre": "Pilastra prefabricada de hormigon para medidor",
+          "nombre": "Pilastra de hormigón para medidor",
           "codigo": "",
           "tipoInsumo": "MATERIAL",
           "precio": 484.0,
@@ -194675,7 +194675,7 @@
           "idCanonico": "meson_de_granito_a_0_60_m_m"
         },
         {
-          "nombre": "Rejilla metálica para ropero de 50 cm de fondo",
+          "nombre": "Rejilla metálica para ropero 50 cm",
           "codigo": "",
           "tipoInsumo": "MATERIAL",
           "precio": 257.73,
@@ -204253,7 +204253,7 @@
           "idCanonico": "tecnico_de_proyectos_hr"
         },
         {
-          "nombre": "Tubería de acero con revestimiento epóxico Ø 1/2\"",
+          "nombre": "Tubería de acero epóxica Ø 1/2\"",
           "codigo": "",
           "tipoInsumo": "MATERIAL",
           "precio": 57.6,
@@ -204352,7 +204352,7 @@
           "idCanonico": "instalador_gasista_hr"
         },
         {
-          "nombre": "Tubería de acero con revestimiento epóxico Ø 3/4\"",
+          "nombre": "Tubería de acero epóxica Ø 3/4\"",
           "codigo": "",
           "tipoInsumo": "MATERIAL",
           "precio": 69.12,
@@ -205063,7 +205063,7 @@
           "idCanonico": "camioneta_hr"
         },
         {
-          "nombre": "Materiales importados para instalación de faenas",
+          "nombre": "Materiales importados para faenas",
           "codigo": "",
           "tipoInsumo": "MATERIAL",
           "precio": 59.85,
@@ -205072,7 +205072,7 @@
           "idCanonico": "materiales_importados_para_instalacion_de_faenas_glb"
         },
         {
-          "nombre": "Materiales nacionales para instalación de faenas",
+          "nombre": "Materiales nacionales para faenas",
           "codigo": "",
           "tipoInsumo": "MATERIAL",
           "precio": 40.05,
@@ -205945,7 +205945,7 @@
           "idCanonico": "sifon_plomo_pza"
         },
         {
-          "nombre": "Herramientas de limpieza: escoba, pala y bolsas",
+          "nombre": "Herramientas de limpieza",
           "codigo": "",
           "tipoInsumo": "MATERIAL",
           "precio": 100.0,
@@ -206044,7 +206044,7 @@
           "idCanonico": "vigueta_pret_h_10_m"
         },
         {
-          "nombre": "Complemento de poliestireno expandido 12x42x100",
+          "nombre": "Complemento de plastoformo 12x42x100",
           "codigo": "",
           "tipoInsumo": "MATERIAL",
           "precio": 6.0,
@@ -206575,7 +206575,7 @@
           "idCanonico": "estacas_madera_2_x2_x30cm_pza"
         },
         {
-          "nombre": "Materiales para replanteo y trazado de terreno",
+          "nombre": "Materiales para replanteo y trazado",
           "codigo": "",
           "tipoInsumo": "MATERIAL",
           "precio": 1407.9,
@@ -206647,12 +206647,12 @@
           "idCanonico": "contratuerca_de_5_8_pza"
         },
         {
-          "nombre": "Volanda",
+          "nombre": "Arandela redonda",
           "codigo": "",
           "tipoInsumo": "MATERIAL",
-          "precio": 1.0,
+          "precio": 5.1,
           "unidad": "Pza",
-          "nota": "BD unificada (PRESCOM): precio de referencia nacional",
+          "nota": "BD unificada (PRESCOM): precio de referencia nacional · precio corregido (ref. arandela 7/16\")",
           "idCanonico": "volandas_pza"
         },
         {
@@ -208888,7 +208888,7 @@
           "idCanonico": "baldosas_rejilla_0_64x0_51x0_09m_pza"
         },
         {
-          "nombre": "Colocado de tepe incluye preparacion del suelo",
+          "nombre": "Tepe con preparación del suelo",
           "codigo": "",
           "tipoInsumo": "MATERIAL",
           "precio": 35.0,
@@ -209716,7 +209716,7 @@
           "idCanonico": "clavos_vidrio_kg"
         },
         {
-          "nombre": "Puerta madera mara tablero 1 1/2\" con marco 2\"x6\"",
+          "nombre": "Puerta tablero de mara 1 1/2\" marco 2\"x6\"",
           "codigo": "",
           "tipoInsumo": "MATERIAL",
           "precio": 2114.85,
@@ -210769,7 +210769,7 @@
           "idCanonico": "ventana_aluminio_3_x_1_20_pza"
         },
         {
-          "nombre": "Perfiles y accesorios de aluminio para ventana",
+          "nombre": "Perfiles de aluminio para ventana",
           "codigo": "",
           "tipoInsumo": "MATERIAL",
           "precio": 19.35,
@@ -211165,7 +211165,7 @@
           "idCanonico": "valvula_retencion_check_1_pza"
         },
         {
-          "nombre": "Válvula FG de protección contra golpe de ariete",
+          "nombre": "Válvula FG contra golpe de ariete",
           "codigo": "",
           "tipoInsumo": "MATERIAL",
           "precio": 2500.0,
@@ -211462,7 +211462,7 @@
           "idCanonico": "camara_sifonada_pvc_6x_6_pza"
         },
         {
-          "nombre": "Carbon activado y material filtrante para camara septica",
+          "nombre": "Carbón activado para cámara séptica",
           "codigo": "",
           "tipoInsumo": "MATERIAL",
           "precio": 853.65,
@@ -213865,7 +213865,7 @@
           "idCanonico": "tuberia_pvc_8_e_40_e_c_m"
         },
         {
-          "nombre": "Tubería perforada Ø 4\" PVC E-40 espiga-campana",
+          "nombre": "Tubería PVC perforada E-40 Ø 4\"",
           "codigo": "",
           "tipoInsumo": "MATERIAL",
           "precio": 276.49,
@@ -214747,7 +214747,7 @@
           "idCanonico": "tubo_cem_24_perforado_m"
         },
         {
-          "nombre": "Tubo de ventilación PVC con sombrerete metálico",
+          "nombre": "Tubo de ventilación PVC con sombrerete",
           "codigo": "",
           "tipoInsumo": "MATERIAL",
           "precio": 250.0,
@@ -214990,7 +214990,7 @@
           "idCanonico": "politubo_de_1_comun_m"
         },
         {
-          "nombre": "Materiales para acometida electrica: cable, caja y medidor",
+          "nombre": "Materiales para acometida eléctrica",
           "codigo": "",
           "tipoInsumo": "MATERIAL",
           "precio": 895.35,
@@ -214999,7 +214999,7 @@
           "idCanonico": "materiales_para_acometida_electrica_cable_caja_y_medidor_glb"
         },
         {
-          "nombre": "Materiales importados para acometida eléctrica",
+          "nombre": "Materiales importados acometida eléctrica",
           "codigo": "",
           "tipoInsumo": "MATERIAL",
           "precio": 671.4,
@@ -215647,7 +215647,7 @@
           "idCanonico": "tee_fg_3_comun_pza"
         },
         {
-          "nombre": "Tramite y derecho de conexión eléctrica provisional",
+          "nombre": "Derecho de conexión eléctrica provisional",
           "codigo": "",
           "tipoInsumo": "MATERIAL",
           "precio": 2693.55,
@@ -215827,7 +215827,7 @@
           "idCanonico": "perno_coche_3_8x6_pza"
         },
         {
-          "nombre": "Volanda redonda 7/16\"",
+          "nombre": "Arandela redonda 7/16\"",
           "codigo": "",
           "tipoInsumo": "MATERIAL",
           "precio": 5.1,
@@ -216502,7 +216502,7 @@
           "idCanonico": "cable_multipar_30_pares_xpt_20_22awg_m"
         },
         {
-          "nombre": "Tablero de distribucion telefónico t-gt 20x30x12",
+          "nombre": "Tablero telefónico 20x30x12",
           "codigo": "",
           "tipoInsumo": "MATERIAL",
           "precio": 938.85,
@@ -216655,7 +216655,7 @@
           "idCanonico": "poste_4mx2_1_2_pza"
         },
         {
-          "nombre": "Equipo de encendido para lampara de vapor de mercurio 125 W",
+          "nombre": "Equipo de encendido vapor de mercurio 125 W",
           "codigo": "",
           "tipoInsumo": "MATERIAL",
           "precio": 250.0,
@@ -218347,7 +218347,7 @@
           "idCanonico": "cable_aluminio_ascr_n_2_awg_m"
         },
         {
-          "nombre": "Materiales para toma de fuerza: caja, tomacorriente y cable",
+          "nombre": "Materiales para toma de fuerza",
           "codigo": "",
           "tipoInsumo": "MATERIAL",
           "precio": 62.25,
@@ -218905,7 +218905,7 @@
           "idCanonico": "colchoneta_reno_pza"
         },
         {
-          "nombre": "Hipoclorador de carga constante 45 L de fibra de vidrio",
+          "nombre": "Hipoclorador de fibra de vidrio 45 L",
           "codigo": "",
           "tipoInsumo": "MATERIAL",
           "precio": 3.0,
@@ -219328,7 +219328,7 @@
           "idCanonico": "accesorios_camara_purga_lodos_glb"
         },
         {
-          "nombre": "Accesorios para camara rompe presión de aduccion",
+          "nombre": "Accesorios cámara rompe presión de aducción",
           "codigo": "",
           "tipoInsumo": "MATERIAL",
           "precio": 3000.0,
@@ -219373,7 +219373,7 @@
           "idCanonico": "accesorios_filtro_lento_glb"
         },
         {
-          "nombre": "Tapa metálica 30x35 cm con marco pl 2 mm reforzada",
+          "nombre": "Tapa metálica reforzada 30x35 cm con marco",
           "codigo": "",
           "tipoInsumo": "MATERIAL",
           "precio": 225.15,
@@ -219490,7 +219490,7 @@
           "idCanonico": "valvula_flotador_1_pza"
         },
         {
-          "nombre": "Tapa metálica 45x45 cm con marcos pl 2 mm reforzada",
+          "nombre": "Tapa metálica reforzada 45x45 cm con marco",
           "codigo": "",
           "tipoInsumo": "MATERIAL",
           "precio": 300.15,
@@ -221299,7 +221299,7 @@
           "idCanonico": "sifon_simple_para_lavaplatos_pza"
         },
         {
-          "nombre": "Bañera de hidromasaje de fibra de vidrio 1,60x0,95 m",
+          "nombre": "Bañera de hidromasaje 1,60x0,95 m",
           "codigo": "",
           "tipoInsumo": "MATERIAL",
           "precio": 6818.35,
@@ -221317,7 +221317,7 @@
           "idCanonico": "espejo_e_4_mm_m2"
         },
         {
-          "nombre": "Tina de hidromasaje circular Ø 2,30 m con equipo",
+          "nombre": "Tina de hidromasaje circular Ø 2,30 m",
           "codigo": "",
           "tipoInsumo": "MATERIAL",
           "precio": 9563.84,
@@ -221686,7 +221686,7 @@
           "idCanonico": "baranda_de_tubo_metalico_h_0_90_m_m"
         },
         {
-          "nombre": "Escalera caracol metálica con peldaños de madera h=2,60 m r=0,80 m",
+          "nombre": "Escalera caracol metálica h=2,60 m",
           "codigo": "",
           "tipoInsumo": "MATERIAL",
           "precio": 2501.31,
@@ -221866,7 +221866,7 @@
           "idCanonico": "madera_almendrillo_2x4_p2"
         },
         {
-          "nombre": "Placa de poliestireno expandido para cielo falso con perfiles",
+          "nombre": "Cielo falso de plastoformo con perfiles",
           "codigo": "",
           "tipoInsumo": "MATERIAL",
           "precio": 211.75,
@@ -221956,7 +221956,7 @@
           "idCanonico": "baston_galvanizado_3_4_pza"
         },
         {
-          "nombre": "Pilastra prefabricada de hormigon para medidor",
+          "nombre": "Pilastra de hormigón para medidor",
           "codigo": "",
           "tipoInsumo": "MATERIAL",
           "precio": 484.0,
@@ -222235,7 +222235,7 @@
           "idCanonico": "meson_de_granito_a_0_60_m_m"
         },
         {
-          "nombre": "Rejilla metálica para ropero de 50 cm de fondo",
+          "nombre": "Rejilla metálica para ropero 50 cm",
           "codigo": "",
           "tipoInsumo": "MATERIAL",
           "precio": 257.73,
@@ -231813,7 +231813,7 @@
           "idCanonico": "tecnico_de_proyectos_hr"
         },
         {
-          "nombre": "Tubería de acero con revestimiento epóxico Ø 1/2\"",
+          "nombre": "Tubería de acero epóxica Ø 1/2\"",
           "codigo": "",
           "tipoInsumo": "MATERIAL",
           "precio": 57.6,
@@ -231912,7 +231912,7 @@
           "idCanonico": "instalador_gasista_hr"
         },
         {
-          "nombre": "Tubería de acero con revestimiento epóxico Ø 3/4\"",
+          "nombre": "Tubería de acero epóxica Ø 3/4\"",
           "codigo": "",
           "tipoInsumo": "MATERIAL",
           "precio": 69.12,
@@ -232623,7 +232623,7 @@
           "idCanonico": "camioneta_hr"
         },
         {
-          "nombre": "Materiales importados para instalación de faenas",
+          "nombre": "Materiales importados para faenas",
           "codigo": "",
           "tipoInsumo": "MATERIAL",
           "precio": 59.85,
@@ -232632,7 +232632,7 @@
           "idCanonico": "materiales_importados_para_instalacion_de_faenas_glb"
         },
         {
-          "nombre": "Materiales nacionales para instalación de faenas",
+          "nombre": "Materiales nacionales para faenas",
           "codigo": "",
           "tipoInsumo": "MATERIAL",
           "precio": 40.05,
@@ -233505,7 +233505,7 @@
           "idCanonico": "sifon_plomo_pza"
         },
         {
-          "nombre": "Herramientas de limpieza: escoba, pala y bolsas",
+          "nombre": "Herramientas de limpieza",
           "codigo": "",
           "tipoInsumo": "MATERIAL",
           "precio": 100.0,
@@ -233604,7 +233604,7 @@
           "idCanonico": "vigueta_pret_h_10_m"
         },
         {
-          "nombre": "Complemento de poliestireno expandido 12x42x100",
+          "nombre": "Complemento de plastoformo 12x42x100",
           "codigo": "",
           "tipoInsumo": "MATERIAL",
           "precio": 6.0,
@@ -234135,7 +234135,7 @@
           "idCanonico": "estacas_madera_2_x2_x30cm_pza"
         },
         {
-          "nombre": "Materiales para replanteo y trazado de terreno",
+          "nombre": "Materiales para replanteo y trazado",
           "codigo": "",
           "tipoInsumo": "MATERIAL",
           "precio": 1407.9,
@@ -234207,12 +234207,12 @@
           "idCanonico": "contratuerca_de_5_8_pza"
         },
         {
-          "nombre": "Volanda",
+          "nombre": "Arandela redonda",
           "codigo": "",
           "tipoInsumo": "MATERIAL",
-          "precio": 1.0,
+          "precio": 5.1,
           "unidad": "Pza",
-          "nota": "BD unificada (PRESCOM): precio de referencia nacional",
+          "nota": "BD unificada (PRESCOM): precio de referencia nacional · precio corregido (ref. arandela 7/16\")",
           "idCanonico": "volandas_pza"
         },
         {
@@ -236448,7 +236448,7 @@
           "idCanonico": "baldosas_rejilla_0_64x0_51x0_09m_pza"
         },
         {
-          "nombre": "Colocado de tepe incluye preparacion del suelo",
+          "nombre": "Tepe con preparación del suelo",
           "codigo": "",
           "tipoInsumo": "MATERIAL",
           "precio": 35.0,
@@ -237276,7 +237276,7 @@
           "idCanonico": "clavos_vidrio_kg"
         },
         {
-          "nombre": "Puerta madera mara tablero 1 1/2\" con marco 2\"x6\"",
+          "nombre": "Puerta tablero de mara 1 1/2\" marco 2\"x6\"",
           "codigo": "",
           "tipoInsumo": "MATERIAL",
           "precio": 2114.85,
@@ -238329,7 +238329,7 @@
           "idCanonico": "ventana_aluminio_3_x_1_20_pza"
         },
         {
-          "nombre": "Perfiles y accesorios de aluminio para ventana",
+          "nombre": "Perfiles de aluminio para ventana",
           "codigo": "",
           "tipoInsumo": "MATERIAL",
           "precio": 19.35,
@@ -238725,7 +238725,7 @@
           "idCanonico": "valvula_retencion_check_1_pza"
         },
         {
-          "nombre": "Válvula FG de protección contra golpe de ariete",
+          "nombre": "Válvula FG contra golpe de ariete",
           "codigo": "",
           "tipoInsumo": "MATERIAL",
           "precio": 2500.0,
@@ -239022,7 +239022,7 @@
           "idCanonico": "camara_sifonada_pvc_6x_6_pza"
         },
         {
-          "nombre": "Carbon activado y material filtrante para camara septica",
+          "nombre": "Carbón activado para cámara séptica",
           "codigo": "",
           "tipoInsumo": "MATERIAL",
           "precio": 853.65,
@@ -241425,7 +241425,7 @@
           "idCanonico": "tuberia_pvc_8_e_40_e_c_m"
         },
         {
-          "nombre": "Tubería perforada Ø 4\" PVC E-40 espiga-campana",
+          "nombre": "Tubería PVC perforada E-40 Ø 4\"",
           "codigo": "",
           "tipoInsumo": "MATERIAL",
           "precio": 276.49,
@@ -242307,7 +242307,7 @@
           "idCanonico": "tubo_cem_24_perforado_m"
         },
         {
-          "nombre": "Tubo de ventilación PVC con sombrerete metálico",
+          "nombre": "Tubo de ventilación PVC con sombrerete",
           "codigo": "",
           "tipoInsumo": "MATERIAL",
           "precio": 250.0,
@@ -242550,7 +242550,7 @@
           "idCanonico": "politubo_de_1_comun_m"
         },
         {
-          "nombre": "Materiales para acometida electrica: cable, caja y medidor",
+          "nombre": "Materiales para acometida eléctrica",
           "codigo": "",
           "tipoInsumo": "MATERIAL",
           "precio": 895.35,
@@ -242559,7 +242559,7 @@
           "idCanonico": "materiales_para_acometida_electrica_cable_caja_y_medidor_glb"
         },
         {
-          "nombre": "Materiales importados para acometida eléctrica",
+          "nombre": "Materiales importados acometida eléctrica",
           "codigo": "",
           "tipoInsumo": "MATERIAL",
           "precio": 671.4,
@@ -243207,7 +243207,7 @@
           "idCanonico": "tee_fg_3_comun_pza"
         },
         {
-          "nombre": "Tramite y derecho de conexión eléctrica provisional",
+          "nombre": "Derecho de conexión eléctrica provisional",
           "codigo": "",
           "tipoInsumo": "MATERIAL",
           "precio": 2693.55,
@@ -243387,7 +243387,7 @@
           "idCanonico": "perno_coche_3_8x6_pza"
         },
         {
-          "nombre": "Volanda redonda 7/16\"",
+          "nombre": "Arandela redonda 7/16\"",
           "codigo": "",
           "tipoInsumo": "MATERIAL",
           "precio": 5.1,
@@ -244062,7 +244062,7 @@
           "idCanonico": "cable_multipar_30_pares_xpt_20_22awg_m"
         },
         {
-          "nombre": "Tablero de distribucion telefónico t-gt 20x30x12",
+          "nombre": "Tablero telefónico 20x30x12",
           "codigo": "",
           "tipoInsumo": "MATERIAL",
           "precio": 938.85,
@@ -244215,7 +244215,7 @@
           "idCanonico": "poste_4mx2_1_2_pza"
         },
         {
-          "nombre": "Equipo de encendido para lampara de vapor de mercurio 125 W",
+          "nombre": "Equipo de encendido vapor de mercurio 125 W",
           "codigo": "",
           "tipoInsumo": "MATERIAL",
           "precio": 250.0,
@@ -245907,7 +245907,7 @@
           "idCanonico": "cable_aluminio_ascr_n_2_awg_m"
         },
         {
-          "nombre": "Materiales para toma de fuerza: caja, tomacorriente y cable",
+          "nombre": "Materiales para toma de fuerza",
           "codigo": "",
           "tipoInsumo": "MATERIAL",
           "precio": 62.25,
@@ -246465,7 +246465,7 @@
           "idCanonico": "colchoneta_reno_pza"
         },
         {
-          "nombre": "Hipoclorador de carga constante 45 L de fibra de vidrio",
+          "nombre": "Hipoclorador de fibra de vidrio 45 L",
           "codigo": "",
           "tipoInsumo": "MATERIAL",
           "precio": 3.0,
@@ -246888,7 +246888,7 @@
           "idCanonico": "accesorios_camara_purga_lodos_glb"
         },
         {
-          "nombre": "Accesorios para camara rompe presión de aduccion",
+          "nombre": "Accesorios cámara rompe presión de aducción",
           "codigo": "",
           "tipoInsumo": "MATERIAL",
           "precio": 3000.0,
@@ -246933,7 +246933,7 @@
           "idCanonico": "accesorios_filtro_lento_glb"
         },
         {
-          "nombre": "Tapa metálica 30x35 cm con marco pl 2 mm reforzada",
+          "nombre": "Tapa metálica reforzada 30x35 cm con marco",
           "codigo": "",
           "tipoInsumo": "MATERIAL",
           "precio": 225.15,
@@ -247050,7 +247050,7 @@
           "idCanonico": "valvula_flotador_1_pza"
         },
         {
-          "nombre": "Tapa metálica 45x45 cm con marcos pl 2 mm reforzada",
+          "nombre": "Tapa metálica reforzada 45x45 cm con marco",
           "codigo": "",
           "tipoInsumo": "MATERIAL",
           "precio": 300.15,
@@ -248859,7 +248859,7 @@
           "idCanonico": "sifon_simple_para_lavaplatos_pza"
         },
         {
-          "nombre": "Bañera de hidromasaje de fibra de vidrio 1,60x0,95 m",
+          "nombre": "Bañera de hidromasaje 1,60x0,95 m",
           "codigo": "",
           "tipoInsumo": "MATERIAL",
           "precio": 6818.35,
@@ -248877,7 +248877,7 @@
           "idCanonico": "espejo_e_4_mm_m2"
         },
         {
-          "nombre": "Tina de hidromasaje circular Ø 2,30 m con equipo",
+          "nombre": "Tina de hidromasaje circular Ø 2,30 m",
           "codigo": "",
           "tipoInsumo": "MATERIAL",
           "precio": 9563.84,
@@ -249246,7 +249246,7 @@
           "idCanonico": "baranda_de_tubo_metalico_h_0_90_m_m"
         },
         {
-          "nombre": "Escalera caracol metálica con peldaños de madera h=2,60 m r=0,80 m",
+          "nombre": "Escalera caracol metálica h=2,60 m",
           "codigo": "",
           "tipoInsumo": "MATERIAL",
           "precio": 2501.31,
@@ -249426,7 +249426,7 @@
           "idCanonico": "madera_almendrillo_2x4_p2"
         },
         {
-          "nombre": "Placa de poliestireno expandido para cielo falso con perfiles",
+          "nombre": "Cielo falso de plastoformo con perfiles",
           "codigo": "",
           "tipoInsumo": "MATERIAL",
           "precio": 211.75,
@@ -249516,7 +249516,7 @@
           "idCanonico": "baston_galvanizado_3_4_pza"
         },
         {
-          "nombre": "Pilastra prefabricada de hormigon para medidor",
+          "nombre": "Pilastra de hormigón para medidor",
           "codigo": "",
           "tipoInsumo": "MATERIAL",
           "precio": 484.0,
@@ -249795,7 +249795,7 @@
           "idCanonico": "meson_de_granito_a_0_60_m_m"
         },
         {
-          "nombre": "Rejilla metálica para ropero de 50 cm de fondo",
+          "nombre": "Rejilla metálica para ropero 50 cm",
           "codigo": "",
           "tipoInsumo": "MATERIAL",
           "precio": 257.73,
