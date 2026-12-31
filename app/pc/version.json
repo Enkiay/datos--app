@@ -1,10 +1,10 @@
 {
-  "version": "2.8.21",
-  "url": "https://github.com/Enkiay/datos--app/releases/download/pc-v2.8.21/ArqOn.Desktop_2.8.21_x64-setup.exe",
+  "version": "2.8.22",
+  "url": "https://github.com/Enkiay/datos--app/releases/download/pc-v2.8.22/ArqOn.Desktop_2.8.22_x64-setup.exe",
   "notas": "",
-  "publicado": "2026-12-02",
-  "sha256": "7cd2926f346a2ca8b1f11a39c016095020f2abd5f64464277de31de694c61a02",
-  "firma": "Kgm6/jY730IvQaN714bSsQ50BWtd0H/vidX8430rMcxIz6AE6lJNnN8FhnkjvRYtduk3Tb9bsbf1rfftZeRZAA==",
+  "publicado": "2026-12-31",
+  "sha256": "0aaea54d72f75f7e4f99aba82e1c0b2a0f53fffad2be5bf078479b3050fc5a9a",
+  "firma": "Qlfu0bgKeJk1Btqw3eij4tPq/t8wWQ6zMIMbuTGdhmdCCd8iLAPR73NwvRHxHx5q3BMPDKJwspnTzV+DsU1mAA==",
   "minima": "2.5.4",
-  "firmaManifiesto": "8ZoEIyp+35GjySbaFAVznZTGv0TvUZofxbmMOarkJNH16LyVWcEW7wuFOhlyLZbp6FKbHWDzCcdxFm27QnkaDQ=="
+  "firmaManifiesto": "wav1V1n6qXh5cn9OvS4QR3vvO4QdMYd3vDrjLCSqhku2s5LKdlNTHOGVAJBj/Q2D8WVD6HaXeK6V0z/8E4ZdDQ=="
 }
